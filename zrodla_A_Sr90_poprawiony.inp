@@ -63,14 +63,14 @@ USRBIN           -5.       -5.      5.05       20.       20.       40. &
 USRBIN           10.      DOSE      -22.        5.        5.      6.05DoseTot
 USRBIN           -5.       -5.      5.05        1.        1.        1. &
 * Widma i liczba czastek przed oslona i za oslona (prad jednokierunkowy)
-USRBDX           -1.  ELECTRON      -23.  POWIETRZ    OSLONA      400.e_naAl
+USRBDX            1.  ELECTRON      -23.  POWIETRZ    OSLONA      400.e_naAl
 USRBDX        0.0006        0.      120.                            1. &
-USRBDX           -1.  ELECTRON      -23.    OSLONA    TARCZA      100.e_naPMMA
+USRBDX            1.  ELECTRON      -23.    OSLONA    TARCZA      100.e_naPMMA
 USRBDX        0.0006        0.      120.                            1. &
-USRBDX           -1.    PHOTON      -23.    OSLONA    TARCZA      100.g_naPMMA
+USRBDX            1.    PHOTON      -23.    OSLONA    TARCZA      100.g_naPMMA
 USRBDX        0.0006        0.      120.                            1. &
 * Widmo fluencji elektronow w tarczy (USRTRACK)
-USRTRACK         -1.  ELECTRON      -24.    TARCZA      100.      120.e_PMMA
+USRTRACK          1.  ELECTRON      -24.    TARCZA      100.      120.e_PMMA
 USRTRACK      0.0006        0.                                         &
 RANDOMIZ          1.
 * 1e6 historii na cykl; w Flair uruchamiac >= 3-5 cykli

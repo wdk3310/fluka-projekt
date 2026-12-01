@@ -1,0 +1,100 @@
+# flair project file
+Version: 300
+Mode: fluka
+Title: Projekt Zrodla - B: Cs-137 gamma 662 keV, kolimator Pb 20 st., oslona Pb, fantom
+Input: zrodla_B_Cs137.flair
+Page: Flair
+plotengine: Gnuplot
+
+# Run information
+Run: <default>
+	StartRun: 1796158941.9572415
+	open:     1
+End
+
+# Plots information
+Plot: Red
+	Type: Geometry
+	basisu: 0 0 1
+	basisv: 1 0 0
+	coord: Z-X
+	extends: 100.0 48.375451263537904
+	group: Geometry
+	layer: Media
+End
+Plot: Green
+	Type: Geometry
+	basisu: 0.836516 0.0173376 0.547668
+	basisv: 0.224144 0.901221 -0.370891
+	extends: 100.0 48.375451263537904
+	group: Geometry
+	layer: 3D
+End
+Plot: Blue
+	Type: Geometry
+	basisu: 0 0 1
+	coord: Z-Y
+	extends: 100.0 48.25511432009627
+	group: Geometry
+	layer: Media
+End
+Plot: Magenta
+	Type: Geometry
+	coord: X-Y
+	extends: 100.0 48.25511432009627
+	group: Geometry
+	layer: Media
+End
+Plot: Mapa XZ
+	Type: USRBIN
+	cblabel: Moc dawki [Gy/h]
+	cblog: 1
+	cbtics: 1
+	datafile: zrodla_B_Cs137_21.bnn
+	grid: 0
+	hist: 2D Projection
+	int: 7.3996472947146548E-005
+	max: 7.05672073E-06
+	min: 9.10664688E-15
+	norm: 9.817e8
+	open: 1
+	proj: Y
+	title: Cs-137: moc dawki w płaszczyźnie XZ
+	xlabel: z [cm]
+	ylabel: x[cm]
+End
+Plot: Profil wzdluz z
+	Type: USRBIN
+	cblog: 1
+	cbtics: 1
+	datafile: zrodla_B_Cs137_22.bnn
+	errors: 1
+	grid: 0
+	hist: 1D Projection
+	int: 8.9376416498297039E-006
+	max: 1.69096452E-07
+	min: 5.38808635E-13
+	norm: 9.817e8
+	open: 1
+	title: Plot USRBIN
+	xlabel: Moc dawki [Gy/h]
+	ylabel: x [cm]
+	ylog: 1
+End
+Plot: widma fotonow
+	Type: USR-1D
+	det.0: 2
+	det.1: 4
+	file.0: zrodla_B_Cs137_23_tab.lis
+	file.1: zrodla_B_Cs137_23_tab.lis
+	grid: 0
+	name.0: przed osłoną Pb
+	name.1: za osłoną Pb
+	ndetectors: 2
+	open: 1
+	xlabel: Energia [GeV]
+	y.0: 0
+	y.1: 0
+	ylabel: Fluencja fotonów [1/(cm^2 s GeV)]
+	ylog: 1
+End

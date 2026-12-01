@@ -9,8 +9,8 @@ Dir:   /fluka_master/fluka4-3.4
 Data:  /fluka_master/fluka4-3.4/data
 Exec:  /fluka_master/fluka4-3.4/bin/fluka
 Input: /home/v/vkedwoj/fluka-projekt/zrodla_A_Sr90_poprawiony.inp
-Initial seed already exists
-Running fluka in /home/v/vkedwoj/fluka-projekt/fluka_2519811
+Initial seed copied from /fluka_master/fluka4-3.4/data
+Running fluka in /home/v/vkedwoj/fluka-projekt/fluka_2586260
 
 ======================== Running FLUKA for cycle # 1 ========================
 Removing links
