@@ -5,7 +5,7 @@ Title: Projekt Zrodla - A: Sr-90 beta 546 keV, oslona Al, tarcza PMMA
 Input: zrodla_A_Sr90_poprawiony.flair
 Notes:
 	|{img:rozklad_dawki_wzdluz_osi_z_Al_PMMA.png}
-Page: Flair
+Page: Input
 plotengine: Gnuplot
 
 # Run information
@@ -61,6 +61,7 @@ Plot: Profil dawki (DoseZ)
 	int: 7.0274390281288568E-005
 	max: 5.19111836E-06
 	min: 1.62129299E-09
+	open: 1
 	title: Rozkład dawki wzdłuż osi z - osłona Al + PMMA
 	xlabel: z [cm]
 	ylabel: Dawka [GeV/g na elektron]
@@ -77,6 +78,7 @@ Plot: Mapa XZ (Dose_XZ)
 	int: 7.2157820656401162E-003
 	max: 4.15882714E-05
 	min: 9.27607088E-11
+	open: 1
 	proj: Y
 	title: Rozkład dawki w płaszczyźnie XZ
 	xlabel: z [cm]
@@ -91,9 +93,10 @@ Plot: prodzekt_A_plot
 	name.0: przed osłoną Al
 	name.1: za osłoną Al
 	ndetectors: 2
-	title: Fluorescencja elektronów od energii
+	open: 1
+	title: Fluencja elektronów od energii
 	xlabel: Energia [GeV]
 	y.0: 0
 	y.1: 0
-	ylabel: Fluorescencja elektronów [1/(cm^2 GeV) na elektron]
+	ylabel: Fluencja elektronów [1/(cm^2 GeV) na elektron]
 End

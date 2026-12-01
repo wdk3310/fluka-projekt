@@ -22,3 +22,39 @@ Saving additional files generated
      Moving "fort.23" to "/home/v/vkedwoj/fluka-projekt/zrodla_B_Cs137001_fort.23"
      Moving "fort.24" to "/home/v/vkedwoj/fluka-projekt/zrodla_B_Cs137001_fort.24"
 ======================== Running FLUKA for cycle # 2 ========================
+Removing links
+Removing temporary files
+Saving output and random number seed
+Saving additional files generated
+     Moving "fort.21" to "/home/v/vkedwoj/fluka-projekt/zrodla_B_Cs137002_fort.21"
+     Moving "fort.22" to "/home/v/vkedwoj/fluka-projekt/zrodla_B_Cs137002_fort.22"
+     Moving "fort.23" to "/home/v/vkedwoj/fluka-projekt/zrodla_B_Cs137002_fort.23"
+     Moving "fort.24" to "/home/v/vkedwoj/fluka-projekt/zrodla_B_Cs137002_fort.24"
+======================== Running FLUKA for cycle # 3 ========================
+Removing links
+Removing temporary files
+Saving output and random number seed
+Saving additional files generated
+     Moving "fort.21" to "/home/v/vkedwoj/fluka-projekt/zrodla_B_Cs137003_fort.21"
+     Moving "fort.22" to "/home/v/vkedwoj/fluka-projekt/zrodla_B_Cs137003_fort.22"
+     Moving "fort.23" to "/home/v/vkedwoj/fluka-projekt/zrodla_B_Cs137003_fort.23"
+     Moving "fort.24" to "/home/v/vkedwoj/fluka-projekt/zrodla_B_Cs137003_fort.24"
+======================== Running FLUKA for cycle # 4 ========================
+Removing links
+Removing temporary files
+Saving output and random number seed
+Saving additional files generated
+     Moving "fort.21" to "/home/v/vkedwoj/fluka-projekt/zrodla_B_Cs137004_fort.21"
+     Moving "fort.22" to "/home/v/vkedwoj/fluka-projekt/zrodla_B_Cs137004_fort.22"
+     Moving "fort.23" to "/home/v/vkedwoj/fluka-projekt/zrodla_B_Cs137004_fort.23"
+     Moving "fort.24" to "/home/v/vkedwoj/fluka-projekt/zrodla_B_Cs137004_fort.24"
+======================== Running FLUKA for cycle # 5 ========================
+Removing links
+Removing temporary files
+Saving output and random number seed
+Saving additional files generated
+     Moving "fort.21" to "/home/v/vkedwoj/fluka-projekt/zrodla_B_Cs137005_fort.21"
+     Moving "fort.22" to "/home/v/vkedwoj/fluka-projekt/zrodla_B_Cs137005_fort.22"
+     Moving "fort.23" to "/home/v/vkedwoj/fluka-projekt/zrodla_B_Cs137005_fort.23"
+     Moving "fort.24" to "/home/v/vkedwoj/fluka-projekt/zrodla_B_Cs137005_fort.24"
+End of FLUKA run

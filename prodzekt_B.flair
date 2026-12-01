@@ -3,12 +3,13 @@ Version: 300
 Mode: fluka
 Title: Projekt Zrodla - B: Cs-137 gamma 662 keV, kolimator Pb 20 st., oslona Pb, fantom
 Input: zrodla_B_Cs137.flair
-Page: Flair
+Page: Input
 plotengine: Gnuplot
 
 # Run information
 Run: <default>
-	StartRun: 1796158941.9572415
+	Status:   3
+	StartRun: 1796160825.1903625
 	open:     1
 End
 
@@ -53,9 +54,9 @@ Plot: Mapa XZ
 	datafile: zrodla_B_Cs137_21.bnn
 	grid: 0
 	hist: 2D Projection
-	int: 7.3996472947146548E-005
-	max: 7.05672073E-06
-	min: 9.10664688E-15
+	int: 7.4126524616750298E-005
+	max: 7.02842044E-06
+	min: 5.43736834E-15
 	norm: 9.817e8
 	open: 1
 	proj: Y
@@ -71,9 +72,9 @@ Plot: Profil wzdluz z
 	errors: 1
 	grid: 0
 	hist: 1D Projection
-	int: 8.9376416498297039E-006
-	max: 1.69096452E-07
-	min: 5.38808635E-13
+	int: 8.8752785179884005E-006
+	max: 1.72542926E-07
+	min: 4.08615036E-13
 	norm: 9.817e8
 	open: 1
 	title: Plot USRBIN
