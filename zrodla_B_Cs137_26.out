@@ -10,51 +10,6 @@ Data:  /fluka_master/fluka4-3.4/data
 Exec:  /fluka_master/fluka4-3.4/bin/fluka
 Input: /nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26.inp
 Initial seed copied from /fluka_master/fluka4-3.4/data
-Running fluka in /nahema/fluka_work/vkedwoj/fluka-projekt/fluka_2633061
+Running fluka in /nahema/fluka_work/vkedwoj/fluka-projekt/fluka_2714692
 
 ======================== Running FLUKA for cycle # 1 ========================
-Removing links
-Removing temporary files
-Saving output and random number seed
-Saving additional files generated
-     Moving "fort.21" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26001_fort.21"
-     Moving "fort.22" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26001_fort.22"
-     Moving "fort.23" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26001_fort.23"
-     Moving "fort.24" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26001_fort.24"
-======================== Running FLUKA for cycle # 2 ========================
-Removing links
-Removing temporary files
-Saving output and random number seed
-Saving additional files generated
-     Moving "fort.21" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26002_fort.21"
-     Moving "fort.22" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26002_fort.22"
-     Moving "fort.23" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26002_fort.23"
-     Moving "fort.24" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26002_fort.24"
-======================== Running FLUKA for cycle # 3 ========================
-Removing links
-Removing temporary files
-Saving output and random number seed
-Saving additional files generated
-     Moving "fort.21" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26003_fort.21"
-     Moving "fort.22" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26003_fort.22"
-     Moving "fort.23" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26003_fort.23"
-     Moving "fort.24" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26003_fort.24"
-======================== Running FLUKA for cycle # 4 ========================
-Removing links
-Removing temporary files
-Saving output and random number seed
-Saving additional files generated
-     Moving "fort.21" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26004_fort.21"
-     Moving "fort.22" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26004_fort.22"
-     Moving "fort.23" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26004_fort.23"
-     Moving "fort.24" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26004_fort.24"
-======================== Running FLUKA for cycle # 5 ========================
-Removing links
-Removing temporary files
-Saving output and random number seed
-Saving additional files generated
-     Moving "fort.21" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26005_fort.21"
-     Moving "fort.22" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26005_fort.22"
-     Moving "fort.23" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26005_fort.23"
-     Moving "fort.24" to "/nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_26005_fort.24"
-End of FLUKA run
