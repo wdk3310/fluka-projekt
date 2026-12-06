@@ -1,19 +1,12 @@
 # flair project file
 Version: 300
 Mode: fluka
-md5: 7b2a7a35a0eb82ba276ab2a9915dd22b
+md5: 9c71a5d29a01bca056090578cc951024
 Input:
 TITLE
 	Projekt Zrodla - A: Sr-90 beta 546 keV, oslona Al, tarcza PMMA
-* Kolumny: 1-10 karta, 11-70 W1..W6 po 10 znakow, 71-80 SDUM
-*...+....1....+....2....+....3....+....4....+....5....+....6....+....7....+....8
 DEFAULTS PRECISIO
-* Zrodlo: elektrony 546 keV (W1<0 => energia kinetyczna w GeV),
-* W3 >= 2000*pi mrad => emisja izotropowa
 BEAM ELECTRON -0.000546 0. 6300. 0. 0. 1.
-* Srodek zrodla w (0,0,0); CART-VOL: W1..W6 = wewn./zewn. PELNE dlugosci
-* krawedzi (dx, dy, dz) prostopadloscianu wysrodkowanego w punkcie powyzej
-* => zrodlo 10 x 10 x 0.01 cm (z nieco < 0.01, zeby nie losowac na granicy)
 BEAMPOS , 0. 0. 0.
 BEAMPOS CART-VOL 0. 10. 0. 10. 0. 0.0098
 GEOBEGIN COMBNAME
@@ -28,6 +21,7 @@ RPP src_b -5.0 5.0 -5.0 5.0 -0.005 0.005
 RPP al_b -10.0 10.0 -10.0 10.0 5.00 5.05
 * Tarcza PMMA 10 x 10 x 1 cm, tuz za oslona
 RPP pmma_b -5.0 5.0 -5.0 5.0 5.05 6.05
+	@select=1
 END
 REGION BLKBODY 5
 	+blk_b -air_b

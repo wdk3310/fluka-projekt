@@ -1,7 +1,7 @@
 # flair project file
 Version: 300
 Mode: fluka
-md5: b480230698a06e667ee0fce86ed911e9
+md5: 09bbf8ee2db673ebd4c7bda035c9f422
 Input:
 TITLE
 	Projekt Zrodla - B: Cs-137 gamma 662 keV, kolimator Pb 20 st., oslona Pb, fantom
@@ -64,7 +64,7 @@ USRBDX g_zaPb 1 PHOTON -23. OSLONA POWIETRZ 1600. 0.0007 0. 140.,,, 1.
 USRBDX g_naFant 1. PHOTON -23. POWIETRZ FANTOM 4200. 0.0007 0. 140.,,, 1.
 USRTRACK g_Fant 1 PHOTON -24. FANTOM 18000. 140. 0.0007 0.
 RANDOMIZ , 1.
-START , 1500000.
+START , 5000000.
 STOP
 EndInput
 

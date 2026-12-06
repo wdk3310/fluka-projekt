@@ -63,5 +63,5 @@ USRBDX        0.0007        0.      140.                            1. &
 USRTRACK           1    PHOTON      -24.    FANTOM    18000.      140.g_Fant
 USRTRACK      0.0007        0.                                         &
 RANDOMIZ          1.
-START       1500000.
+START       5000000.
 STOP

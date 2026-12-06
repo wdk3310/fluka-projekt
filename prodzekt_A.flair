@@ -5,13 +5,13 @@ Title: Projekt Zrodla - A: Sr-90 beta 546 keV, oslona Al, tarcza PMMA
 Input: zrodla_A_Sr90_poprawiony.flair
 Notes:
 	|{img:rozklad_dawki_wzdluz_osi_z_Al_PMMA.png}
-Page: Input
+Page: Plot
 plotengine: Gnuplot
 
 # Run information
 Run: <default>
 	Status:   3
-	StartRun: 1796160253.6124551
+	StartRun: 1796475771.1798997
 	open:     1
 End
 
@@ -21,34 +21,36 @@ Plot: Red
 	basisu: 0 0 1
 	basisv: 1 0 0
 	coord: Z-X
-	extends: 6.49054715188745 3.139831474198261
+	extends: 4600.511990936964 2225.5184360489284
 	group: Geometry
 	layer: Media
-	origin: -0.633524 0 5.25747
+	origin: 298.126 0 435.981
 End
 Plot: Green
 	Type: Geometry
 	basisu: 0.836516 0.0173377 0.547668
 	basisv: 0.224144 0.901221 -0.370891
-	extends: 100.0 48.375451263537904
+	extends: 172.79999999999995 83.59277978339347
 	group: Geometry
 	layer: 3D
+	origin: 25.7672 21.0938 4.99961
 End
 Plot: Blue
 	Type: Geometry
 	basisu: 0 0 1
 	coord: Z-Y
-	extends: 11.215665478461514 5.412132198391176
+	extends: 7.788656582264933 3.7584251377716464
 	group: Geometry
 	layer: Media
-	origin: 0 -2.98853 4.37115
+	origin: 0 -1.96467 2.96034
 End
 Plot: Magenta
 	Type: Geometry
 	coord: X-Y
-	extends: 100.0 48.25511432009627
+	extends: 172.79999999999995 83.38483754512632
 	group: Geometry
 	layer: Media
+	origin: -17.6963 -6.48279 0
 End
 Plot: Profil dawki (DoseZ)
 	Type: USRBIN
@@ -61,15 +63,16 @@ Plot: Profil dawki (DoseZ)
 	int: 7.0274390281288568E-005
 	max: 5.19111836E-06
 	min: 1.62129299E-09
+	norm: 2.231
 	open: 1
 	title: Rozkład dawki wzdłuż osi z - osłona Al + PMMA
 	xlabel: z [cm]
-	ylabel: Dawka [GeV/g na elektron]
+	ylabel: Dawka [Gy/h]
 	ylog: 1
 End
 Plot: Mapa XZ (Dose_XZ)
 	Type: USRBIN
-	cblabel: Dawka [GeV/g na elektron]
+	cblabel: Dawka [Gy/h]
 	cblog: 1
 	cbtics: 1
 	datafile: zrodla_A_Sr90_poprawiony_21.bnn
@@ -78,6 +81,7 @@ Plot: Mapa XZ (Dose_XZ)
 	int: 7.2157820656401162E-003
 	max: 4.15882714E-05
 	min: 9.27607088E-11
+	norm: 2.231
 	open: 1
 	proj: Y
 	title: Rozkład dawki w płaszczyźnie XZ

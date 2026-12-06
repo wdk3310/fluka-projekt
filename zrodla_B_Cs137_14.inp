@@ -1,0 +1,67 @@
+TITLE
+Projekt Zrodla - B: Cs-137 gamma 662 keV, kolimator Pb 20 st., oslona Pb, fantom
+DEFAULTS                                                              PRECISIO
+BEAM       -0.000662        0.     6300.        0.        0.        1.PHOTON
+BEAMPOS           0.        0.        0.
+BEAMPOS           0.      0.99        0.      0.24                    CYLI-VOL
+GEOBEGIN                                                              COMBNAME
+    0    0          Cs-137 + kapsula Pb + oslona Pb + fantom PMMA
+RPP blk_b      -70.0 70.0 -70.0 70.0 -50.0 110.0
+RPP air_b      -60.0 60.0 -60.0 60.0 -40.0 100.0
+RCC src_b      0.0 0.0 -0.25 0.0 0.0 0.5 1.0
+RCC cap_b      0.0 0.0 -5.0 0.0 0.0 10.0 5.0
+TRC col_b      0.0 0.0 0.25 0.0 0.0 5.25 1.0 1.92572
+RPP shl_b      -20.0 20.0 -20.0 20.0 30.0 32.0
+RPP phm_b      -15.0 15.0 -15.0 15.0 50.0 70.0
+END
+BLKBODY      5 +blk_b -air_b
+POWIETRZ     5 +air_b -cap_b -shl_b -phm_b
+ZRODLO       5 +src_b
+KOLIMAT      5 +col_b +cap_b
+FANTOM       5 +phm_b
+KAPSULA      5 +cap_b -src_b -col_b
+OSLONA       5 +shl_b
+END
+GEOEND
+MATERIAL                      0.00120479                              AIR
+COMPOUND   -0.000124    CARBON -0.755268  NITROGEN -0.231781    OXYGENAIR
+COMPOUND   -0.012827     ARGON                                        AIR
+MATERIAL                            1.19                              PMMA
+COMPOUND          5.    CARBON        8.  HYDROGEN        2.    OXYGENPMMA
+MATERIAL         55.   132.905     1.873                              CESIUM
+MATERIAL         17.    35.453 0.0029947                              CHLORINE
+MATERIAL                            3.99                              CSCL
+COMPOUND          1.    CESIUM        1.  CHLORINE                    CSCL
+ASSIGNMA    BLCKHOLE   BLKBODY
+ASSIGNMA         AIR  POWIETRZ
+ASSIGNMA        CSCL    ZRODLO
+ASSIGNMA         AIR   KOLIMAT
+ASSIGNMA        PMMA    FANTOM
+ASSIGNMA        LEAD   KAPSULA
+ASSIGNMA        LEAD    OSLONA
+EMFCUT        -1E-05     1E-06            POWIETRZ    FANTOM
+EMFCUT       -0.0001     1E-06             KAPSULA    OSLONA
+EMFCUT        -1E-05     1E-06        1.  HYDROGEN  @LASTMAT          PROD-CUT
+USRBIN           10.      DOSE      -21.       40.        1.       75.DoseXZ
+USRBIN          -40.       -1.      -10.      160.        1.      170. &
+USRBIN           10.    ENERGY      -21.       40.        1.       75.EdepXZ
+USRBIN          -40.       -1.      -10.      160.        1.      170. &
+USRBIN           10.      DOSE      -22.        2.        2.       72.DoseZ
+USRBIN           -2.       -2.        5.        1.        1.      670. &
+USRBIN           10.      DOSE      -22.       15.       15.       70.DoseFant
+USRBIN          -15.      -15.       50.       30.       30.       40. &
+USRBIN           10.      DOSE      -22.       15.       15.       70.DoseTot
+USRBIN          -15.      -15.       50.        1.        1.        1. &
+USRBDX             1    PHOTON      -23.   KOLIMAT  POWIETRZ     10.61g_kolim
+USRBDX        0.0007        0.      140.                            1. &
+USRBDX             1    PHOTON      -23.  POWIETRZ    OSLONA     1600.g_przedPb
+USRBDX        0.0007        0.      140.                            1. &
+USRBDX             1    PHOTON      -23.    OSLONA  POWIETRZ     1600.g_zaPb
+USRBDX        0.0007        0.      140.                            1. &
+USRBDX            1.    PHOTON      -23.  POWIETRZ    FANTOM     4200.g_naFant
+USRBDX        0.0007        0.      140.                            1. &
+USRTRACK           1    PHOTON      -24.    FANTOM    18000.      140.g_Fant
+USRTRACK      0.0007        0.                                         &
+RANDOMIZ          1.        14
+START       5000000.
+STOP
