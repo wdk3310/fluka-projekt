@@ -1,0 +1,106 @@
+# flair project file
+Version: 300
+Mode: fluka
+Title: Projekt Zrodla - A: Sr-90 beta 546 keV, oslona Al, tarcza PMMA
+Input: zrodla_A_Sr90_poprawiony.flair
+Notes:
+	|{img:rozklad_dawki_wzdluz_osi_z_Al_PMMA.png}
+Page: Plot
+plotengine: Gnuplot
+
+# Run information
+Run: <default>
+	Status:   3
+	StartRun: 1796475771.1798997
+	open:     1
+End
+
+# Plots information
+Plot: Red
+	Type: Geometry
+	basisu: 0 0 1
+	basisv: 1 0 0
+	coord: Z-X
+	extends: 4600.511990936964 2225.5184360489284
+	group: Geometry
+	layer: Media
+	origin: 298.126 0 435.981
+End
+Plot: Green
+	Type: Geometry
+	basisu: 0.836516 0.0173377 0.547668
+	basisv: 0.224144 0.901221 -0.370891
+	extends: 172.79999999999995 83.59277978339347
+	group: Geometry
+	layer: 3D
+	origin: 25.7672 21.0938 4.99961
+End
+Plot: Blue
+	Type: Geometry
+	basisu: 0 0 1
+	coord: Z-Y
+	extends: 7.788656582264933 3.7584251377716464
+	group: Geometry
+	layer: Media
+	origin: 0 -1.96467 2.96034
+End
+Plot: Magenta
+	Type: Geometry
+	coord: X-Y
+	extends: 172.79999999999995 83.38483754512632
+	group: Geometry
+	layer: Media
+	origin: -17.6963 -6.48279 0
+End
+Plot: Profil dawki (DoseZ)
+	Type: USRBIN
+	cblog: 1
+	cbtics: 1
+	datafile: zrodla_A_Sr90_poprawiony_22.bnn
+	errors: 1
+	grid: 0
+	hist: 1D Projection
+	int: 7.0274390281288568E-005
+	max: 5.19111836E-06
+	min: 1.62129299E-09
+	norm: 2.231
+	open: 1
+	title: Rozkład dawki wzdłuż osi z - osłona Al + PMMA
+	xlabel: z [cm]
+	ylabel: Dawka [Gy/h]
+	ylog: 1
+End
+Plot: Mapa XZ (Dose_XZ)
+	Type: USRBIN
+	cblabel: Dawka [Gy/h]
+	cblog: 1
+	cbtics: 1
+	datafile: zrodla_A_Sr90_poprawiony_21.bnn
+	grid: 0
+	hist: 2D Projection
+	int: 7.2157820656401162E-003
+	max: 4.15882714E-05
+	min: 9.27607088E-11
+	norm: 2.231
+	open: 1
+	proj: Y
+	title: Rozkład dawki w płaszczyźnie XZ
+	xlabel: z [cm]
+	ylabel: x [cm]
+End
+Plot: prodzekt_A_plot
+	Type: USR-1D
+	det.1: 2
+	file.0: zrodla_A_Sr90_poprawiony_23_tab.lis
+	file.1: zrodla_A_Sr90_poprawiony_23_tab.lis
+	grid: 0
+	name.0: przed osłoną Al
+	name.1: za osłoną Al
+	ndetectors: 2
+	open: 1
+	title: Fluencja elektronów od energii
+	xlabel: Energia [GeV]
+	y.0: 0
+	y.1: 0
+	ylabel: Fluencja elektronów [1/(cm^2 GeV) na elektron]
+End

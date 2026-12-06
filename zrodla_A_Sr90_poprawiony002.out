@@ -1,0 +1,1953 @@
+1 *====================================================================*
+  *                                                                    *
+  *          FFFFF  L      U   U  K   K   AAA             4            *
+  *          F      L      U   U  K  K   A   A          4 4            *
+  *          F      L      U   U  K K    A   A         4  4            *
+  *          FFFF   L      U   U  KK     AAAAA  ===   4   4            *
+  *          F      L      U   U  K K    A   A  ===  4444444           *
+  *          F      L      U   U  K  K   A   A            4            *
+  *          F      LLLLL   UUU   K   K  A   A            4            *
+  *                                                                    *
+  *                       http://fluka.cern                            *
+  *                                                                    *
+  *               Copyright (C) CERN 2020 and after                    *
+  *               Copyright (C) CERN & INFN  2003-2019                 *
+  *                       All Rights Reserved.                         *
+  *                                                                    *
+  *====================================================================*
+
+1  *********************************************************************
+
+   FLUKA Version 4-3.4        by CERN   DATE: 12/05/26    TIME: 14:20:03
+
+   MD5SUM      : 05ac4aa678b59e534a18fa024edad225
+   SHA256      : 9abf3ff48ac277e882ced5ae3001c7f61c809be7
+   COMMIT DATE : 2023-09-29 16:24:59 +0200               
+   DPMSHA      : b5d876d441b51fde69d36ecb808767bb23e1876d
+
+   *********************************************************************
+ 
+ Successfully allocated   680000000 bytes of memory
+ 
+
+ ***** Next control card *****   TITLE      0.000       0.000       0.000       0.000       0.000       0.000                
+
+
+
+     Projekt Zrodla - A: Sr-90 beta 546 keV, oslona Al, tarcza PMMA                  
+
+
+
+ ***** Next control card *****   DEFAULTS   0.000       0.000       0.000       0.000       0.000       0.000      PRECISIO  
+
+ *----------------    Powietrze suche (ulamki masowe => wartosci ujemne)                               ----------------*
+ *----------------    PMMA C5H8O2, 1.19 g/cm3 (liczby atomow => wartosci dodatnie)                     ----------------*
+ *----------------    Wariant BEZ oslony: zamien ALUMINUM na AIR (geometria i estymatory bez zmian)    ----------------*
+ *----------------    Progi transportu (regiony) i produkcji (materialy): e 10 keV, gamma 1 keV        ----------------*
+ *----------------    ---------------- Estymatory ----------------                                     ----------------*
+ *----------------    2D dawka i energia w plaszczyznie XZ (usrednione po |y|<5 cm)                    ----------------*
+ *----------------    1D dawka wzdluz osi z przez oslone i tarcze (krok 0.05 mm)                       ----------------*
+ *----------------    3D dawka w tarczy PMMA (rozklad boczny i glebokosciowy)                          ----------------*
+ *----------------    Srednia dawka w calej tarczy (1 bin = objetosc tarczy)                           ----------------*
+ *----------------    Widma i liczba czastek przed oslona i za oslona (prad jednokierunkowy)           ----------------*
+ *----------------    Widmo fluencji elektronow w tarczy (USRTRACK)                                    ----------------*
+ *----------------    1e6 historii na cykl; w Flair uruchamiac >= 3-5 cykli                            ----------------*
+
+ ***** Next control card *****   BEAM     -5.4600E-04   0.000       6300.       0.000       0.000       1.000      ELECTRON  
+
+
+ **** Density scaling factors start at location        1 and end at     4000 (I*4 addr.) ****
+
+ ***** Next control card *****   BEAMPOS    0.000       0.000       0.000       0.000       0.000       0.000                
+
+
+ ***** Next control card *****   BEAMPOS    0.000       10.00       0.000       10.00       0.000      9.8000E-03  CART-VOL  
+
+
+ ***** Next control card *****   GEOBEGIN   0.000       0.000       0.000       0.000       0.000       0.000      COMBNAME  
+
+1
+
+          Sr-90 + Al + PMMA                                           
+
+                    IVLFLG= 0          IDBG = 0
+
+
+
+                                                  Body data
+ *
+ *---------------    Swiat 100x100 cm; ponizej plaszczyzny zrodla (z < -0.005) czarna dziura          ---------------*
+ *
+ *
+ *---------------    => promieniowanie rozchodzi sie w powietrzu tylko w polprzestrzen z > 0          ---------------*
+ *
+  RPP blk_b            1 -0.60000000D+02  0.60000000D+02 -0.60000000D+02  0.60000000D+02 -0.60000000D+02  0.60000000D+02         5
+ *
+ *---------------    Zrodlo 10 x 10 x 0.01 cm, srodek w (0,0,0)                                       ---------------*
+ *
+  RPP air_b            2 -0.50000000D+02  0.50000000D+02 -0.50000000D+02  0.50000000D+02 -0.50000000D-02  0.50000000D+02        15
+ *
+ *---------------    Oslona Al 0.5 mm, 20 x 20 cm (szersza niz tarcza => cien na cala tarcze)         ---------------*
+ *
+  RPP src_b            3 -0.50000000D+01  0.50000000D+01 -0.50000000D+01  0.50000000D+01 -0.50000000D-02  0.50000000D-02        25
+ *
+ *---------------    Tarcza PMMA 10 x 10 x 1 cm, tuz za oslona                                        ---------------*
+ *
+  RPP al_b             4 -0.10000000D+02  0.10000000D+02 -0.10000000D+02  0.10000000D+02  0.50000000D+01  0.50500000D+01        35
+  RPP pmma_b           5 -0.50000000D+01  0.50000000D+01 -0.50000000D+01  0.50000000D+01  0.50500000D+01  0.60500000D+01        45
+  END                  6  0.00000000D+00  0.00000000D+00  0.00000000D+00  0.00000000D+00  0.00000000D+00  0.00000000D+00        55
+ Number of bodies         5
+ Length of FPD-Array     60
+
+  Accuracy parameter:  3.29E-06 suggested:  3.29E-06
+
+  Detected max. geometry dimension:   50.     cm
+
+
+                                                  Input region data
+BLKBODY       5 +        blk_b    -        air_b                                                                                    
+POWIETRZ      5 +        air_b    -        src_b    -        al_b     -                                                             
+pmma_b                                                                                                                              
+ZRODLO        5 +        src_b                                                                                                      
+OSLONA        5 +        al_b                                                                                                       
+TARCZA        5 +        pmma_b                                                                                                     
+  END                                                                                                                               
+ Number of input regions       5
+ Number of  code zones         5
+ Length of integer array     132
+
+
+ CODE ZONE    INPUT REGION   ZONE DATA LOC.    NO. OF BODIES    REGION NO.
+      1            1              41                 2               1
+      2            2              50                 4               2
+      3            3              67                 1               3
+      4            4              72                 1               4
+      5            5              77                 1               5
+
+
+    I    IR1(I)    IR2(I)
+    1       1         1
+    2       2         2
+    3       3         3
+    4       4         4
+    5       5         5
+
+
+ Interpreted body echo 
+
+
+ Body n.        1  RPP  blk_b      Rot.     0
+         -60.00000              60.00000             -60.00000              60.00000             -60.00000              60.00000    
+ Body n.        2  RPP  air_b      Rot.     0
+         -50.00000              50.00000             -50.00000              50.00000            -0.5000000E-02          50.00000    
+ Body n.        3  RPP  src_b      Rot.     0
+         -5.000000              5.000000             -5.000000              5.000000            -0.5000000E-02         0.5000000E-02
+ Body n.        4  RPP  al_b       Rot.     0
+         -10.00000              10.00000             -10.00000              10.00000              5.000000              5.050000    
+ Body n.        5  RPP  pmma_b     Rot.     0
+         -5.000000              5.000000             -5.000000              5.000000              5.050000              6.050000    
+
+
+ Interpreted region echo 
+
+
+ Region n.        1 BLKBODY 
+                  1       -2
+ Region n.        2 POWIETRZ
+                  2       -3       -4       -5
+ Region n.        3 ZRODLO  
+                  3
+ Region n.        4 OSLONA  
+                  4
+ Region n.        5 TARCZA  
+                  5
+
+ All region volumes set to 1
+
+ 
+
+           Volumes (cm**3)
+1
+    Reg.       1           2           3           4           5
+ Volume   1.000D+00   1.000D+00   1.000D+00   1.000D+00   1.000D+00
+0NGEOM=      4002,   NGLAST=      4344
+
+ **** Stars/Energy accumulation arrays start at location     4347 and end at     4386 (I*4 addr.) ****
+
+ **** Minimum step size array start at location     4389 and end at     4402 (I*4 addr.) ****
+
+ **** Maximum step size array start at location     4405 and end at     4418 (I*4 addr.) ****
+GEOEND                                                                          
+
+
+ Total time used for geometry initialization:  1.762E-03 s
+
+
+
+ ***** Next control card *****   MATERIAL   0.000       0.000      1.2048E-03   0.000       0.000       0.000      AIR       
+
+
+ ***** Next control card *****   MATERIAL   0.000       0.000       1.190       0.000       0.000       0.000      PMMA      
+
+
+ ***** Next control card *****   COMPOUND -1.2400E-04   6.000     -0.7553       7.000     -0.2318       8.000      AIR       
+
+
+ ***** Next control card *****   COMPOUND -1.2827E-02   20.00       0.000       0.000       0.000       0.000      AIR       
+
+
+ ***** Next control card *****   COMPOUND   5.000       6.000       8.000       3.000       2.000       8.000      PMMA      
+
+
+ ***** Next control card *****   RANDOMIZ   1.000       0.000       0.000       0.000       0.000       0.000                
+
+ RM64 INITIALIZED:       98765     12345   667317435         0
+
+ ***** Next control card *****   ASSIGNMA   1.000       1.000       0.000       0.000       0.000       0.000                
+
+
+ ***** Next control card *****   ASSIGNMA   26.00       2.000       0.000       0.000       0.000       0.000                
+
+
+ ***** Next control card *****   ASSIGNMA   26.00       3.000       0.000       0.000       0.000       0.000                
+
+
+ ***** Next control card *****   ASSIGNMA   10.00       4.000       0.000       0.000       0.000       0.000                
+
+
+ ***** Next control card *****   ASSIGNMA   27.00       5.000       0.000       0.000       0.000       0.000                
+
+
+ ***** Next control card *****   EMFCUT   -1.0000E-05  1.0000E-06   0.000       2.000       5.000       0.000                
+
+
+ ***** Next control card *****   EMFCUT   -1.0000E-05  1.0000E-06   1.000       10.00       710.0       0.000      PROD-CUT  
+
+
+ ***** Next control card *****   USRBIN     10.00       228.0      -21.00       20.00       5.000       10.00      DoseXZ    
+
+
+ ***** Next control card *****   USRBIN    -20.00      -5.000       0.000       160.0       1.000       200.0       &        
+
+
+ ***** Next control card *****   USRBIN     10.00       208.0      -21.00       20.00       5.000       10.00      EdepXZ    
+
+
+ ***** Next control card *****   USRBIN    -20.00      -5.000       0.000       160.0       1.000       200.0       &        
+
+
+ ***** Next control card *****   USRBIN     10.00       228.0      -22.00       5.000       5.000       6.100      DoseZ     
+
+
+ ***** Next control card *****   USRBIN    -5.000      -5.000       4.900       1.000       1.000       240.0       &        
+
+
+ ***** Next control card *****   USRBIN     10.00       228.0      -22.00       5.000       5.000       6.050      DosePMMA  
+
+
+ ***** Next control card *****   USRBIN    -5.000      -5.000       5.050       20.00       20.00       40.00       &        
+
+
+ ***** Next control card *****   USRBIN     10.00       228.0      -22.00       5.000       5.000       6.050      DoseTot   
+
+
+ ***** Next control card *****   USRBIN    -5.000      -5.000       5.050       1.000       1.000       1.000       &        
+
+
+ ***** Next control card *****   USRBDX     1.000       3.000      -23.00       2.000       4.000       400.0      e_naAl    
+
+
+ ***** Next control card *****   USRBDX    6.0000E-04   0.000       120.0       0.000       0.000       1.000       &        
+
+
+ ***** Next control card *****   USRBDX     1.000       3.000      -23.00       4.000       5.000       100.0      e_naPMMA  
+
+
+ ***** Next control card *****   USRBDX    6.0000E-04   0.000       120.0       0.000       0.000       1.000       &        
+
+
+ ***** Next control card *****   USRBDX     1.000       7.000      -23.00       4.000       5.000       100.0      g_naPMMA  
+
+
+ ***** Next control card *****   USRBDX    6.0000E-04   0.000       120.0       0.000       0.000       1.000       &        
+
+
+ ***** Next control card *****   USRTRACK   1.000       3.000      -24.00       5.000       100.0       120.0      e_PMMA    
+
+
+ ***** Next control card *****   USRTRACK  6.0000E-04   0.000       0.000       0.000       0.000       0.000       &        
+
+
+ ***** Next control card *****   START     1.0000E+06   0.000       0.000       0.000       0.000       0.000                
+
+
+
+ Total time used for input reading:  4.212E-03 s
+
+
+
+ === Magnetic fields ===
+
+ === Magnetic field region assignments ===
+
+  **** Power exponent for grey particle correlations set at  -13.0000000     ****
+
+  *** Reading evaporation and nuclear data from unit: 14
+
+****** Nuclear data file for Fluka v4 *******
+
+File Version:_    43.0
+
+  *** Evaporation: using NNDC (1996) data ***
+
+ Starting location in blank common of LVL data:    4420
+ Last location in blank common of LVL data:     9634675
+
+ Starting location in blank common of  CE   data: 9634676
+ Last location in blank common of  CE   data:     9685435
+
+ Starting location in blank common of alpha data: 9685436
+ Last location in blank common of alpha data:     9688195
+
+ Starting location in blank common of gamma data: 9688196
+ Last location in blank common of gamma data:     9819129
+
+ Starting location in blank common of beta data: 9819130
+ Last location in blank common of beta data:     9861432
+
+ Starting location in blank common of GDR data: 9861433
+ Last location in blank common of GDR data:     9916487
+
+ Starting location in blank common of (g,x) data: 9916488
+ Last location in blank common of (g,x) data:    10219408
+
+  **** RIPL2/Ign. self-cons. T=0 N,Z-dep. level density used ****
+  ****      RIPL-2 / Ignyatuk level density en. dep. used    ****
+  **** with Moller, Nix self-cons set of parameters for T=oo ****
+  ****       Original Gilbert/Cameron pairing energy used    ****
+
+
+  **** Maximum Fermi momentum  :   0.268371314      GeV/c ****
+
+  **** Maximum Fermi energy    :    3.76013778E-02  GeV   ****
+
+  **** Average Fermi energy    :    2.26768460E-02  GeV   ****
+
+  **** Average binding energy  :    7.68006314E-03  GeV   ****
+
+  **** Nuclear well depth      :    4.52814400E-02  GeV   ****
+
+  **** Excess  mass  for 11-B  :    8.66803993E-03  GeV   ****
+
+  **** Cameron E. m. for 11-B  :    7.92484451E-03  GeV   ****
+
+  **** Cam.El. E. m. for 11-B  :    8.51833168E-03  GeV   ****
+
+  **** My.&Sw. E. m. for 11-B  :    8.87639914E-03  GeV   ****
+
+  **** Atomic  mass  for 11-B  :    10.2551060      GeV   ****
+
+  **** Nuclear mass  for 11-B  :    10.2525511      GeV   ****
+
+  **** Excess  mass  for 12-C  :    0.00000000      GeV   ****
+
+  **** Cameron E. m. for 12-C  :    1.51353085E-03  GeV   ****
+
+  **** Cam.El. E. m. for 12-C  :    1.63579860E-03  GeV   ****
+
+  **** My.&Sw. E. m. for 12-C  :   -3.83192004E-04  GeV   ****
+
+  **** Atomic  mass  for 12-C  :    11.1779318      GeV   ****
+
+  **** Nuclear mass  for 12-C  :    11.1748667      GeV   ****
+
+  **** Excess  mass  for 13-C  :    3.12499981E-03  GeV   ****
+
+  **** Cameron E. m. for 13-C  :    2.87424121E-03  GeV   ****
+
+  **** Cam.El. E. m. for 13-C  :    3.48056527E-03  GeV   ****
+
+  **** My.&Sw. E. m. for 13-C  :    3.55792139E-03  GeV   ****
+
+  **** Atomic  mass  for 13-C  :    12.1125507      GeV   ****
+
+  **** Nuclear mass  for 13-C  :    12.1094866      GeV   ****
+
+  **** Excess  mass  for 14-N  :    2.86339992E-03  GeV   ****
+
+  **** Cameron E. m. for 14-N  :    3.37313744E-03  GeV   ****
+
+  **** Cam.El. E. m. for 14-N  :    3.69752850E-03  GeV   ****
+
+  **** My.&Sw. E. m. for 14-N  :    2.86558736E-03  GeV   ****
+
+  **** Atomic  mass  for 14-N  :    13.0437841      GeV   ****
+
+  **** Nuclear mass  for 14-N  :    13.0402088      GeV   ****
+
+  **** Excess  mass  for 15-O  :    2.85555003E-03  GeV   ****
+
+  **** Cameron E. m. for 15-O  :    2.40658456E-03  GeV   ****
+
+  **** Cam.El. E. m. for 15-O  :    2.59008165E-03  GeV   ****
+
+  **** My.&Sw. E. m. for 15-O  :    3.32844956E-03  GeV   ****
+
+  **** Atomic  mass  for 15-O  :    13.9752703      GeV   ****
+
+  **** Nuclear mass  for 15-O  :    13.9711847      GeV   ****
+
+  **** Excess  mass  for 16-O  :   -4.73699998E-03  GeV   ****
+
+  **** Cameron E. m. for 16-O  :   -3.31055629E-03  GeV   ****
+
+  **** Cam.El. E. m. for 16-O  :   -3.19385715E-03  GeV   ****
+
+  **** My.&Sw. E. m. for 16-O  :   -4.83116647E-03  GeV   ****
+
+  **** Atomic  mass  for 16-O  :    14.8991718      GeV   ****
+
+  **** Nuclear mass  for 16-O  :    14.8950863      GeV   ****
+
+  **** Excess  mass  for 27-Al :   -1.71969198E-02  GeV   ****
+
+  **** Cameron E. m. for 27-Al :   -1.86259765E-02  GeV   ****
+
+  **** Cam.El. E. m. for 27-Al :   -1.71393938E-02  GeV   ****
+
+  **** My.&Sw. E. m. for 27-Al :   -1.71456710E-02  GeV   ****
+
+  **** Atomic  mass  for 27-Al :    25.1331501      GeV   ****
+
+  **** Nuclear mass  for 27-Al :    25.1265125      GeV   ****
+
+  **** Excess  mass  for 28-Si :   -2.14928202E-02  GeV   ****
+
+  **** Cameron E. m. for 28-Si :   -2.20552329E-02  GeV   ****
+
+  **** Cam.El. E. m. for 28-Si :   -2.02140864E-02  GeV   ****
+
+  **** My.&Sw. E. m. for 28-Si :   -2.15357170E-02  GeV   ****
+
+  **** Atomic  mass  for 28-Si :    26.0603485      GeV   ****
+
+  **** Nuclear mass  for 28-Si :    26.0532017      GeV   ****
+
+  **** Excess  mass  for 40-Ca :   -3.48461308E-02  GeV   ****
+
+  **** Cameron E. m. for 40-Ca :   -3.57677415E-02  GeV   ****
+
+  **** Cam.El. E. m. for 40-Ca :   -3.36877368E-02  GeV   ****
+
+  **** My.&Sw. E. m. for 40-Ca :   -3.49160209E-02  GeV   ****
+
+  **** Atomic  mass  for 40-Ca :    37.2249260      GeV   ****
+
+  **** Nuclear mass  for 40-Ca :    37.2147255      GeV   ****
+
+  **** Excess  mass  for 55-Fe :   -5.74751087E-02  GeV   ****
+
+  **** Cameron E. m. for 55-Fe :   -5.95041849E-02  GeV   ****
+
+  **** Cam.El. E. m. for 55-Fe :   -5.80860823E-02  GeV   ****
+
+  **** My.&Sw. E. m. for 55-Fe :   -5.75032495E-02  GeV   ****
+
+  **** Atomic  mass  for 55-Fe :    51.1747131      GeV   ****
+
+  **** Nuclear mass  for 55-Fe :    51.1614609      GeV   ****
+
+  **** Excess  mass  for 56-Fe :   -6.06013089E-02  GeV   ****
+
+  **** Cameron E. m. for 56-Fe :   -6.23576604E-02  GeV   ****
+
+  **** Cam.El. E. m. for 56-Fe :   -6.08849637E-02  GeV   ****
+
+  **** My.&Sw. E. m. for 56-Fe :   -6.04862086E-02  GeV   ****
+
+  **** Atomic  mass  for 56-Fe :    52.1030807      GeV   ****
+
+  **** Nuclear mass  for 56-Fe :    52.0898285      GeV   ****
+
+  **** Excess  mass  for 107-Ag:   -8.84052590E-02  GeV   ****
+
+  **** Cameron E. m. for 107-Ag:   -8.91378522E-02  GeV   ****
+
+  **** Cam.El. E. m. for 107-Ag:   -8.86852369E-02  GeV   ****
+
+  **** My.&Sw. E. m. for 107-Ag:   -8.82571116E-02  GeV   ****
+
+  **** Atomic  mass  for 107-Ag:    99.5814896      GeV   ****
+
+  **** Nuclear mass  for 107-Ag:    99.5576096      GeV   ****
+
+  **** Excess  mass  for 132-Xe:   -8.92794058E-02  GeV   ****
+
+  **** Cameron E. m. for 132-Xe:   -8.98088515E-02  GeV   ****
+
+  **** Cam.El. E. m. for 132-Xe:   -8.92864987E-02  GeV   ****
+
+  **** My.&Sw. E. m. for 132-Xe:   -8.94251093E-02  GeV   ****
+
+  **** Atomic  mass  for 132-Xe:    122.867973      GeV   ****
+
+  **** Nuclear mass  for 132-Xe:    122.840576      GeV   ****
+
+  **** Excess  mass  for 181-Ta:   -4.84412275E-02  GeV   ****
+
+  **** Cameron E. m. for 181-Ta:   -4.81105074E-02  GeV   ****
+
+  **** Cam.El. E. m. for 181-Ta:   -4.78131436E-02  GeV   ****
+
+  **** My.&Sw. E. m. for 181-Ta:   -4.82191741E-02  GeV   ****
+
+  **** Atomic  mass  for 181-Ta:    168.552032      GeV   ****
+
+  **** Nuclear mass  for 181-Ta:    168.515137      GeV   ****
+
+  **** Excess  mass  for 208-Pb:   -2.17638295E-02  GeV   ****
+
+  **** Cameron E. m. for 208-Pb:   -1.84126478E-02  GeV   ****
+
+  **** Cam.El. E. m. for 208-Pb:   -2.03331560E-02  GeV   ****
+
+  **** My.&Sw. E. m. for 208-Pb:   -2.09293775E-02  GeV   ****
+
+  **** Atomic  mass  for 208-Pb:    193.729050      GeV   ****
+
+  **** Nuclear mass  for 208-Pb:    193.687683      GeV   ****
+
+  **** Excess  mass  for 209-Bi:   -1.82725303E-02  GeV   ****
+
+  **** Cameron E. m. for 209-Bi:   -1.47107309E-02  GeV   ****
+
+  **** Cam.El. E. m. for 209-Bi:   -1.71704441E-02  GeV   ****
+
+  **** My.&Sw. E. m. for 209-Bi:   -1.77380107E-02  GeV   ****
+
+  **** Atomic  mass  for 209-Bi:    194.664047      GeV   ****
+
+  **** Nuclear mass  for 209-Bi:    193.687195      GeV   ****
+
+  **** Excess  mass  for 235-U :    4.09132205E-02  GeV   ****
+
+  **** Cameron E. m. for 235-U :    4.64000776E-02  GeV   ****
+
+  **** Cam.El. E. m. for 235-U :    4.20622788E-02  GeV   ****
+
+  **** My.&Sw. E. m. for 235-U :    4.13222089E-02  GeV   ****
+
+  **** Atomic  mass  for 235-U :    218.942078      GeV   ****
+
+  **** Nuclear mass  for 235-U :    218.895767      GeV   ****
+
+  **** Excess  mass  for 238-U :    4.73045185E-02  GeV   ****
+
+  **** Cameron E. m. for 238-U :    5.24553321E-02  GeV   ****
+
+  **** Cam.El. E. m. for 238-U :    4.81762439E-02  GeV   ****
+
+  **** My.&Sw. E. m. for 238-U :    4.73943055E-02  GeV   ****
+
+  **** Atomic  mass  for 238-U :    221.742950      GeV   ****
+
+  **** Nuclear mass  for 238-U :    221.696655      GeV   ****
+
+  **** Evaporation from residual nucleus activated **** 
+  **** Deexcitation gamma   production   activated **** 
+  **** Evaporated "heavies" transport    activated **** 
+  **** High Energy fission   requested & activated **** 
+  **** Fermi Break Up        requested & activated **** 
+
+
+ ****  Neutrino generators initialized  F  T  T ****
+
+
+
+ *** Neutrino xsec file header:       Neutrino Xsec file from nundis + nunres ***
+ *** Neutrino xsec file generated on:  DATE:  6/ 1/15,  TIME: 12:53:31 ***
+
+    Minimum kinetic energy for BME   :   1.0000E-03 (GeV/n)
+    Overall minimum kinetic energy for ion nuclear interactions:   1.0000E-03 (GeV/n)
+
+
+ Rayleigh option requested for medium number    1
+
+ Rayleigh option requested for medium number    2
+
+ Rayleigh option requested for medium number    3
+
+  **** Fluorescence data successfully retrieved from unit          13  ****
+
+ **** Subroutine Mulmix: medium n.   26 ****
+
+ Number of elements =   4,  Density=   1.204790E-03 (g/cm**3)
+0  I         Z              Pa            F_i            Rho_i 
+ Index    Atomic         Atomic       Proportion     Proportion 
+          Number         Weight        by Number      by weight 
+
+    1    6.00000        12.0107       1.501906E-04   1.493940E-07
+    2    7.00000        14.0067       0.784431       9.099393E-04
+    3    8.00000        15.9994       0.210748       2.792474E-04
+    4    18.0000        39.9480       4.671102E-03   1.545384E-05
+
+ ZTILDE,AE1O3,BLCCRA=   7.56377E+00   2.51981E+00   9.97355E-03
+
+ **** Warning!!! Least square fit for blccre failed to keep max. rel. Blcce err. below 1% ****
+ **** Max. error is   1.1 %, for beta2 = 0.00358 ****
+
+
+ ZTILDE,AE1O3,BLCCRE=   6.53933E+00   2.51981E+00   1.04505E-02
+ BLCC,XCC,TFFLU0,XR0FLU=   7.70398E+00   2.63537E-05   8.69055E-01   4.25526E-05
+ BLCCE,XCCE,TFEMF0,XR0EMF=   8.76462E+00   2.80872E-02   2.28234E+00   9.00128E-02
+ Particle n.:   -6  Ecutm (prim. & sec.) =   3.727     GeV   3.727     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   -5  Ecutm (prim. & sec.) =   2.808     GeV   2.808     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   -4  Ecutm (prim. & sec.) =   2.809     GeV   2.809     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   -3  Ecutm (prim. & sec.) =   1.876     GeV   1.876     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:    1  Ecutm (prim. & sec.) =  0.9383     GeV  0.9383     GeV,    Hthnsz =  0.9387     GeV
+ Particle n.:    2  Ecutm (prim. & sec.) =  0.9383     GeV  0.9383     GeV,    Hthnsz =  0.9387     GeV
+ Particle n.:    3  Ecutm (prim. & sec.) =  5.1417E-04 GeV  5.1417E-04 GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:    4  Ecutm (prim. & sec.) =  5.1417E-04 GeV  5.1417E-04 GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   10  Ecutm (prim. & sec.) =  0.1057     GeV  0.1057     GeV,    Hthnsz =  0.1091     GeV
+ Particle n.:   11  Ecutm (prim. & sec.) =  0.1057     GeV  0.1057     GeV,    Hthnsz =  0.1091     GeV
+ Particle n.:   13  Ecutm (prim. & sec.) =  0.1396     GeV  0.1396     GeV,    Hthnsz =  0.1422     GeV
+ Particle n.:   14  Ecutm (prim. & sec.) =  0.1396     GeV  0.1396     GeV,    Hthnsz =  0.1422     GeV
+ Particle n.:   15  Ecutm (prim. & sec.) =  0.4936     GeV  0.4936     GeV,    Hthnsz =  0.4944     GeV
+ Particle n.:   16  Ecutm (prim. & sec.) =  0.4936     GeV  0.4936     GeV,    Hthnsz =  0.4944     GeV
+ Particle n.:   20  Ecutm (prim. & sec.) =   1.197     GeV   1.197     GeV,    Hthnsz =   1.198     GeV
+ Particle n.:   21  Ecutm (prim. & sec.) =   1.189     GeV   1.189     GeV,    Hthnsz =   1.190     GeV
+ Particle n.:   31  Ecutm (prim. & sec.) =   1.189     GeV   1.189     GeV,    Hthnsz =   1.190     GeV
+ Particle n.:   33  Ecutm (prim. & sec.) =   1.197     GeV   1.197     GeV,    Hthnsz =   1.198     GeV
+ Particle n.:   36  Ecutm (prim. & sec.) =   1.321     GeV   1.321     GeV,    Hthnsz =   1.322     GeV
+ Particle n.:   37  Ecutm (prim. & sec.) =   1.321     GeV   1.321     GeV,    Hthnsz =   1.322     GeV
+ Particle n.:   38  Ecutm (prim. & sec.) =   1.672     GeV   1.672     GeV,    Hthnsz =   1.673     GeV
+ Particle n.:   39  Ecutm (prim. & sec.) =   1.672     GeV   1.672     GeV,    Hthnsz =   1.673     GeV
+ Particle n.:   41  Ecutm (prim. & sec.) =   1.777     GeV   1.777     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   42  Ecutm (prim. & sec.) =   1.777     GeV   1.777     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   45  Ecutm (prim. & sec.) =   1.869     GeV   1.869     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   46  Ecutm (prim. & sec.) =   1.869     GeV   1.869     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   49  Ecutm (prim. & sec.) =   1.968     GeV   1.968     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   50  Ecutm (prim. & sec.) =   1.968     GeV   1.968     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   51  Ecutm (prim. & sec.) =   2.285     GeV   2.285     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   52  Ecutm (prim. & sec.) =   2.468     GeV   2.468     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   54  Ecutm (prim. & sec.) =   2.574     GeV   2.574     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   57  Ecutm (prim. & sec.) =   2.285     GeV   2.285     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   58  Ecutm (prim. & sec.) =   2.468     GeV   2.468     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   60  Ecutm (prim. & sec.) =   2.574     GeV   2.574     GeV,    Hthnsz =  1.0000E+30 GeV
+ **** Atomic electron contribution accounted via the Fano correction  ****
+ **** f_Fano = 9.481E+00, Z_Fano = 7.359E+00                          ****
+ **** Nuclear finite size effects requested and implemented ****
+
+ **** Subroutine Mulmix: medium n.   10 ****
+
+ Number of elements =   1,  Density=    2.69900     (g/cm**3)
+0  I         Z              Pa            F_i            Rho_i 
+ Index    Atomic         Atomic       Proportion     Proportion 
+          Number         Weight        by Number      by weight 
+
+    1    13.0000        26.9815        1.00000        2.69900    
+
+ ZTILDE,AE1O3,BLCCRA=   1.30000E+01   2.99932E+00   3.00583E-02
+
+ **** Warning!!! Least square fit for blccre failed to keep max. rel. Blcce err. below 1% ****
+ **** Max. error is   2.9 %, for beta2 = 0.37014 ****
+
+
+ ZTILDE,AE1O3,BLCCRE=   1.20000E+01   2.99932E+00   3.00583E-02
+ BLCC,XCC,TFFLU0,XR0FLU=   1.98959E+04   1.62871E-03   3.36511E-04   5.17492E-05
+ BLCCE,XCCE,TFEMF0,XR0EMF=   2.14263E+04   1.69019E+00   9.33609E-04   1.09553E-01
+ Particle n.:   -6  Ecutm (prim. & sec.) =   3.727     GeV   3.727     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   -5  Ecutm (prim. & sec.) =   2.808     GeV   2.808     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   -4  Ecutm (prim. & sec.) =   2.809     GeV   2.809     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   -3  Ecutm (prim. & sec.) =   1.876     GeV   1.876     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:    1  Ecutm (prim. & sec.) =  0.9383     GeV  0.9383     GeV,    Hthnsz =  0.9385     GeV
+ Particle n.:    2  Ecutm (prim. & sec.) =  0.9383     GeV  0.9383     GeV,    Hthnsz =  0.9385     GeV
+ Particle n.:    3  Ecutm (prim. & sec.) =  5.1689E-04 GeV  5.1689E-04 GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:    4  Ecutm (prim. & sec.) =  5.1689E-04 GeV  5.1689E-04 GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   10  Ecutm (prim. & sec.) =  0.1057     GeV  0.1057     GeV,    Hthnsz =  0.1081     GeV
+ Particle n.:   11  Ecutm (prim. & sec.) =  0.1057     GeV  0.1057     GeV,    Hthnsz =  0.1081     GeV
+ Particle n.:   13  Ecutm (prim. & sec.) =  0.1396     GeV  0.1396     GeV,    Hthnsz =  0.1414     GeV
+ Particle n.:   14  Ecutm (prim. & sec.) =  0.1396     GeV  0.1396     GeV,    Hthnsz =  0.1414     GeV
+ Particle n.:   15  Ecutm (prim. & sec.) =  0.4937     GeV  0.4937     GeV,    Hthnsz =  0.4942     GeV
+ Particle n.:   16  Ecutm (prim. & sec.) =  0.4937     GeV  0.4937     GeV,    Hthnsz =  0.4942     GeV
+ Particle n.:   20  Ecutm (prim. & sec.) =   1.197     GeV   1.197     GeV,    Hthnsz =   1.198     GeV
+ Particle n.:   21  Ecutm (prim. & sec.) =   1.189     GeV   1.189     GeV,    Hthnsz =   1.190     GeV
+ Particle n.:   31  Ecutm (prim. & sec.) =   1.189     GeV   1.189     GeV,    Hthnsz =   1.190     GeV
+ Particle n.:   33  Ecutm (prim. & sec.) =   1.197     GeV   1.197     GeV,    Hthnsz =   1.198     GeV
+ Particle n.:   36  Ecutm (prim. & sec.) =   1.321     GeV   1.321     GeV,    Hthnsz =   1.322     GeV
+ Particle n.:   37  Ecutm (prim. & sec.) =   1.321     GeV   1.321     GeV,    Hthnsz =   1.322     GeV
+ Particle n.:   38  Ecutm (prim. & sec.) =   1.672     GeV   1.672     GeV,    Hthnsz =   1.673     GeV
+ Particle n.:   39  Ecutm (prim. & sec.) =   1.672     GeV   1.672     GeV,    Hthnsz =   1.673     GeV
+ Particle n.:   41  Ecutm (prim. & sec.) =   1.777     GeV   1.777     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   42  Ecutm (prim. & sec.) =   1.777     GeV   1.777     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   45  Ecutm (prim. & sec.) =   1.869     GeV   1.869     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   46  Ecutm (prim. & sec.) =   1.869     GeV   1.869     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   49  Ecutm (prim. & sec.) =   1.968     GeV   1.968     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   50  Ecutm (prim. & sec.) =   1.968     GeV   1.968     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   51  Ecutm (prim. & sec.) =   2.285     GeV   2.285     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   52  Ecutm (prim. & sec.) =   2.468     GeV   2.468     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   54  Ecutm (prim. & sec.) =   2.574     GeV   2.574     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   57  Ecutm (prim. & sec.) =   2.285     GeV   2.285     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   58  Ecutm (prim. & sec.) =   2.468     GeV   2.468     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   60  Ecutm (prim. & sec.) =   2.574     GeV   2.574     GeV,    Hthnsz =  1.0000E+30 GeV
+ **** Atomic electron contribution accounted via the Fano correction  ****
+ **** f_Fano = 8.808E+00, Z_Fano = 1.300E+01                          ****
+ **** Nuclear finite size effects requested and implemented ****
+
+ **** Subroutine Mulmix: medium n.   27 ****
+
+ Number of elements =   3,  Density=    1.19000     (g/cm**3)
+0  I         Z              Pa            F_i            Rho_i 
+ Index    Atomic         Atomic       Proportion     Proportion 
+          Number         Weight        by Number      by weight 
+
+    1    6.00000        12.0107       0.333333       0.713810    
+    2    1.00000        1.00794       0.533333       9.584488E-02
+    3    8.00000        15.9994       0.133333       0.380345    
+
+ ZTILDE,AE1O3,BLCCRA=   6.68354E+00   2.51981E+00   7.93774E-03
+
+ ZTILDE,AE1O3,BLCCRE=   5.56216E+00   2.51981E+00   8.03256E-03
+ BLCC,XCC,TFFLU0,XR0FLU=   7.21136E+03   7.67711E-04   9.28421E-04   4.05164E-05
+ BLCCE,XCCE,TFEMF0,XR0EMF=   8.65438E+03   8.30721E-01   2.31141E-03   8.47227E-02
+ Particle n.:   -6  Ecutm (prim. & sec.) =   3.727     GeV   3.727     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   -5  Ecutm (prim. & sec.) =   2.808     GeV   2.808     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   -4  Ecutm (prim. & sec.) =   2.809     GeV   2.809     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   -3  Ecutm (prim. & sec.) =   1.876     GeV   1.876     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:    1  Ecutm (prim. & sec.) =  0.9383     GeV  0.9383     GeV,    Hthnsz =  0.9387     GeV
+ Particle n.:    2  Ecutm (prim. & sec.) =  0.9383     GeV  0.9383     GeV,    Hthnsz =  0.9387     GeV
+ Particle n.:    3  Ecutm (prim. & sec.) =  5.1376E-04 GeV  5.1376E-04 GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:    4  Ecutm (prim. & sec.) =  5.1376E-04 GeV  5.1376E-04 GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   10  Ecutm (prim. & sec.) =  0.1057     GeV  0.1057     GeV,    Hthnsz =  0.1091     GeV
+ Particle n.:   11  Ecutm (prim. & sec.) =  0.1057     GeV  0.1057     GeV,    Hthnsz =  0.1091     GeV
+ Particle n.:   13  Ecutm (prim. & sec.) =  0.1396     GeV  0.1396     GeV,    Hthnsz =  0.1422     GeV
+ Particle n.:   14  Ecutm (prim. & sec.) =  0.1396     GeV  0.1396     GeV,    Hthnsz =  0.1422     GeV
+ Particle n.:   15  Ecutm (prim. & sec.) =  0.4936     GeV  0.4936     GeV,    Hthnsz =  0.4944     GeV
+ Particle n.:   16  Ecutm (prim. & sec.) =  0.4936     GeV  0.4936     GeV,    Hthnsz =  0.4944     GeV
+ Particle n.:   20  Ecutm (prim. & sec.) =   1.197     GeV   1.197     GeV,    Hthnsz =   1.198     GeV
+ Particle n.:   21  Ecutm (prim. & sec.) =   1.189     GeV   1.189     GeV,    Hthnsz =   1.190     GeV
+ Particle n.:   31  Ecutm (prim. & sec.) =   1.189     GeV   1.189     GeV,    Hthnsz =   1.190     GeV
+ Particle n.:   33  Ecutm (prim. & sec.) =   1.197     GeV   1.197     GeV,    Hthnsz =   1.198     GeV
+ Particle n.:   36  Ecutm (prim. & sec.) =   1.321     GeV   1.321     GeV,    Hthnsz =   1.322     GeV
+ Particle n.:   37  Ecutm (prim. & sec.) =   1.321     GeV   1.321     GeV,    Hthnsz =   1.322     GeV
+ Particle n.:   38  Ecutm (prim. & sec.) =   1.672     GeV   1.672     GeV,    Hthnsz =   1.673     GeV
+ Particle n.:   39  Ecutm (prim. & sec.) =   1.672     GeV   1.672     GeV,    Hthnsz =   1.673     GeV
+ Particle n.:   41  Ecutm (prim. & sec.) =   1.777     GeV   1.777     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   42  Ecutm (prim. & sec.) =   1.777     GeV   1.777     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   45  Ecutm (prim. & sec.) =   1.869     GeV   1.869     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   46  Ecutm (prim. & sec.) =   1.869     GeV   1.869     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   49  Ecutm (prim. & sec.) =   1.968     GeV   1.968     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   50  Ecutm (prim. & sec.) =   1.968     GeV   1.968     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   51  Ecutm (prim. & sec.) =   2.285     GeV   2.285     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   52  Ecutm (prim. & sec.) =   2.468     GeV   2.468     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   54  Ecutm (prim. & sec.) =   2.574     GeV   2.574     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   57  Ecutm (prim. & sec.) =   2.285     GeV   2.285     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   58  Ecutm (prim. & sec.) =   2.468     GeV   2.468     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   60  Ecutm (prim. & sec.) =   2.574     GeV   2.574     GeV,    Hthnsz =  1.0000E+30 GeV
+ **** Atomic electron contribution accounted via the Fano correction  ****
+ **** f_Fano = 9.701E+00, Z_Fano = 5.852E+00                          ****
+ **** Nuclear finite size effects requested and implemented ****
+
+ **** Isotope tabulation data start     at location 10219409 and end at 10235030 (I*4 addr.) ****
+
+ **** Non analog absorption factors start     at location 10235033 and end at 10235042 (I*4 addr.) ****
+
+ **** Biased downscattering factors start     at location 10235045 and end at 10235054 (I*4 addr.) ****
+
+ **** Non analog absorption group limits start at location10235055 and end at 10235059 (I*4 addr.) ****
+
+ **** Biased downscattering group limits start at location10235060 and end at 10235064 (I*4 addr.) ****
+
+ **** Cut-off group limits start        at location 10235065 and end at 10235069 (I*4 addr.) ****
+
+ **** Lower Weight Window  limits start at location 10235071 and end at 10235080 (I*4 addr.) ****
+1
+ ***** Neutron Xsec: group limits, average energies, velocities and momenta *****
+ ***** start at location 10235081, end at location 10237248 (I*4 addr.) *****
+
+
+ *****                     Neutron Xsec:                     ****
+ **** Group limits, average energies, velocities and momenta start at location 10235081, end at location 10237248 (I*4 addr.) *****
+
+
+
+ *** Recoil proton production activated for Xsec mat. #    1 ***
+ Group cross sections storage starts at  10277809
+ Last location used for group xsecs  11468707
+
+
+                    *** Values read from the cross section file ***
+    Panini independent Xsec                                                      
+
+ Number of primary groups           260
+ Number of primary downscatters     260
+ Number of primary upscatters        30
+ Number of secondary groups          42
+ Number of secondary downscatters    42
+ Number of neutron+gamma groups     302
+ Total xsec table length            335
+ Loc. of within group (g->g) xsec    34
+ Number of media read               285
+ Number of Leg. coefficients          6
+ Number of discrete angles            3
+
+  **** No bound pointwise H cross sections below  3.059E-09 GeV ****
+
+
+ *** Pointwise cross sections activated for Xsec mat. #    1 HYDROGEN   ***
+ *** from  3.05902E-09 GeV to  2.00000E-02 GeV ***
+1
+  *** Fluka low energy group transport threshold:  261
+      corresponding to an energy threshold of: 1.00001E-14 GeV
+1
+  *** Fluka to low en. xsec material correspondence: printed atomic densities are meaningless when used in a compound ***
+
+   Fluka medium     Name     Xsec medium  atomic density          Id. 1        Id. 2        Id. 3
+     number                   number     ( at/(cm barn) )
+
+         2        VACUUM        1000         0.0000E+00               0            0            0
+
+         3        HYDROGEN         1         0.0000E+00               1           -2          296
+
+         6        CARBON           2         0.0000E+00               6           -2          296
+
+         7        NITROGEN         3         0.0000E+00               7           -2          296
+
+         8        OXYGEN           4         0.0000E+00               8           16          296
+
+        10        ALUMINUM         5         6.0240E-02              13           27          296
+
+        20        ARGON            6         0.0000E+00              18           -2          296
+
+
+
+ No radioactive products/decays requested 
+
+
+
+
+ Flags for applying biasing to prompt and/or decay radiation:
+                        Hadr/muon         EM       Low en. Neut.
+                       Prompt/Decay  Prompt/Decay  Prompt/Decay 
+  Inter./decay length:    T    F        T    F        T    F
+  Leading Particle   :    T    F        T    F        T    F
+  Importance and WW  :    T    F        T    F        T    F
+
+
+
+  EM transport threshold multipliers:      prompt       decay
+                                           1.00E+00    1.00E+00
+
+  *** dp/dx tab. generated up to       8.44 GeV/c/n ***
+
+   *** Barkas Z^3 corrections accounted for ***
+
+   *** Bloch  Z^4 corrections accounted for ***
+
+   *** Mott Z - e corrections accounted for ***
+
+   *** Nuclear stopping power accounted for ***
+
+   **** Nuclear form factor 'a la Kelner' selected      ****
+   **** Standard Coulomb correction selected            ****
+   ****   for charged hadron and muon bremsstrahlung    ****
+
+
+ Material n.    26(AIR     ) matched to AIR     
+
+
+
+ *****   dp/dx : material number  26 "AIR     "    *****
+
+   ***** Gas: actual (Fluka) pressure : 1.0000E+00 atm.                                      *****
+
+   ***** Average excitation energy : 8.5700E+01 eV, weighted Z/A : 4.9919E-01                *****
+   ***** Sternheimer density effect parameters:                                              *****
+   ***** X0 =   1.7418, X1 =   4.2759, C = -10.5961, A =   0.1091 m =   3.3994 D0 =   0.0000 *****
+
+   ***** Restricted energy loss tabulated in    269 intervals *****
+   ***** Delta ray production activated above  1.0000E-04 GeV *****
+
+   ***** dE/dx fluctuations activated for this medium, level  1 *****
+   *****     (up to  2I discrete levels, up to   2 K-edges)     *****
+
+   ***** Restricted pair production energy loss added         *****
+   ***** Exp. pair production activated above  0.0000E+00 GeV *****
+
+   ***** Restricted bremsstrahlung energy loss added          *****
+   ***** Exp. bremsstrahlung activated above   3.3333E-05 GeV *****
+
+
+ *****   dp/dx : material number  10 "ALUMINUM"    *****
+
+   ***** Average excitation energy : 1.6600E+02 eV, weighted Z/A : 4.8181E-01                *****
+   ***** Sternheimer density effect parameters:                                              *****
+   ***** X0 =   0.1708, X1 =   3.0127, C =  -4.2395, A =   0.0802 m =   3.6345 D0 =   0.1200 *****
+
+   ***** Restricted energy loss tabulated in    269 intervals *****
+   ***** Delta ray production activated above  1.0000E-04 GeV *****
+
+   ***** dE/dx fluctuations activated for this medium, level  1 *****
+   *****     (up to  2I discrete levels, up to   2 K-edges)     *****
+
+   ***** Restricted pair production energy loss added         *****
+   ***** Exp. pair production activated above  0.0000E+00 GeV *****
+
+   ***** Restricted bremsstrahlung energy loss added          *****
+   ***** Exp. bremsstrahlung activated above   3.3333E-05 GeV *****
+
+ Material n.    27(PMMA    ) matched to PMMA    
+
+
+
+ *****   dp/dx : material number  27 "PMMA    "    *****
+
+   ***** Average excitation energy : 7.4000E+01 eV, weighted Z/A : 5.3938E-01                *****
+   ***** Sternheimer density effect parameters:                                              *****
+   ***** X0 =   0.1824, X1 =   2.6681, C =  -3.3297, A =   0.1143 m =   3.3836 D0 =   0.0000 *****
+
+   ***** Restricted energy loss tabulated in    269 intervals *****
+   ***** Delta ray production activated above  1.0000E-04 GeV *****
+
+   ***** dE/dx fluctuations activated for this medium, level  1 *****
+   *****     (up to  2I discrete levels, up to   2 K-edges)     *****
+
+   ***** Restricted pair production energy loss added         *****
+   ***** Exp. pair production activated above  0.0000E+00 GeV *****
+
+   ***** Restricted bremsstrahlung energy loss added          *****
+   ***** Exp. bremsstrahlung activated above   3.3333E-05 GeV *****
+
+ ***** dp/dx tabulations in blank common start at location  11470055 *****
+ ***** end at location  11576578 (I*4 addresses) *****
+
+  *** Range: P_max:   1.23008430      P_min   3.98107152E-03  ***
+
+ ***** Range tabulations in blank common start at location  11576581 *****
+ ***** end at location  11576904 (I*4 addresses) *****
+
+
+ *****  Sigtab : material number   6 "CARBON  "    *****
+
+ *****  Muon photonuclear interac. requested       *****
+
+ *****  Xsec tabulations in blank common start at location  11576907 *****
+ *****  end at location  11585862 (I*4 addresses) for this medium *****
+
+
+ *****  Sigtab : material number   7 "NITROGEN"    *****
+
+ *****  Muon photonuclear interac. requested       *****
+
+ *****  Xsec tabulations in blank common start at location  11585863 *****
+ *****  end at location  11594818 (I*4 addresses) for this medium *****
+
+
+ *****  Sigtab : material number   8 "OXYGEN  "    *****
+
+ *****  Muon photonuclear interac. requested       *****
+
+ *****  Xsec tabulations in blank common start at location  11594819 *****
+ *****  end at location  11603774 (I*4 addresses) for this medium *****
+
+
+ *****  Sigtab : material number  20 "ARGON   "    *****
+
+ *****  Muon photonuclear interac. requested       *****
+
+ *****  Xsec tabulations in blank common start at location  11603775 *****
+ *****  end at location  11612730 (I*4 addresses) for this medium *****
+
+
+ *****  Sigtab : material number  26 "AIR     "    *****
+
+ *****  Muon photonuclear interac. requested       *****
+
+ *****  Xsec tabulations in blank common start at location  11612731 *****
+ *****  end at location  11621686 (I*4 addresses) for this medium *****
+
+
+ *****  Sigtab : material number  10 "ALUMINUM"    *****
+
+ *****  Muon photonuclear interac. requested       *****
+
+ *****  Xsec tabulations in blank common start at location  11621687 *****
+ *****  end at location  11630642 (I*4 addresses) for this medium *****
+
+
+ *****  Sigtab : material number   3 "HYDROGEN"    *****
+
+ *****  Muon photonuclear interac. requested       *****
+
+ *****  Xsec tabulations in blank common start at location  11630643 *****
+ *****  end at location  11639598 (I*4 addresses) for this medium *****
+
+
+ *****  Sigtab : material number  27 "PMMA    "    *****
+
+ *****  Muon photonuclear interac. requested       *****
+
+ *****  Xsec tabulations in blank common start at location  11639599 *****
+ *****  end at location  11648554 (I*4 addresses) for this medium *****
+
+
+ ***** Total,elastic,inelastic,pair,bremss. macroscopic cross sections tabulated in     70 intervals *****
+
+ *****  Xsec tabulations in blank common start at location  11576907 *****
+ *****  end at location  11648554 (I*4 addresses) *****
+
+ ***** Form Fact. tabulations in blank common start at location11648555 *****
+ ***** end at location11709926 (I*4 addresses) *****
+    Chem. sym. :  N, Z =  7., A =    14.007, PZ =  7.84431E-01 , RHOZ =  9.09939E-04
+    Chem. sym. :  O, Z =  8., A =    15.999, PZ =  2.10748E-01 , RHOZ =  2.79247E-04
+    Chem. sym. : Ar, Z = 18., A =    39.948, PZ =  4.67110E-03 , RHOZ =  1.54538E-05
+    Chem. sym. :  C, Z =  6., A =    12.011, PZ =  1.50191E-04 , RHOZ =  1.49394E-07
+    Chem. sym. : Al, Z = 13., A =    26.982, PZ =  1.00000E+00 , RHOZ =  2.69900E+00
+    Chem. sym. :  O, Z =  8., A =    15.999, PZ =  1.33333E-01 , RHOZ =  3.80345E-01
+    Chem. sym. :  C, Z =  6., A =    12.011, PZ =  3.33333E-01 , RHOZ =  7.13810E-01
+    Chem. sym. :  H, Z =  1., A =     1.008, PZ =  5.33333E-01 , RHOZ =  9.58449E-02
+ Electron Xsecs for EMF medium #     1(AIR     ) tabulated in    469 intervals
+ Min kin. energy  1.000E-05 (GeV)Max kin. energy   8.44     (GeV)
+ Electron Xsecs for EMF medium #     2(ALUMINUM) tabulated in    469 intervals
+ Min kin. energy  1.000E-05 (GeV)Max kin. energy   8.44     (GeV)
+ Electron Xsecs for EMF medium #     3(PMMA    ) tabulated in    469 intervals
+ Min kin. energy  1.000E-05 (GeV)Max kin. energy   8.44     (GeV)
+
+ ***** EMF   tabulations in blank common start at  location11717123 *****
+ ***** end at location11861292 (I*4 addresses) *****
+
+  **** Fluorescence X-ray production requested for Emf medium #           1  ****
+  **** Maximum K-edge energy   3.17759998E-03  MeV ****
+  **** Lowest energy bin above it #          63  ****
+
+  **** Fluorescence X-ray production requested for Emf medium #           2  ****
+  **** Maximum K-edge energy   1.54990004E-03  MeV ****
+  **** Lowest energy bin above it #          27  ****
+
+  **** Fluorescence X-ray production requested for Emf medium #           3  ****
+  **** Maximum K-edge energy   5.37279993E-04  MeV ****
+  **** Lowest energy bin above it #           0  ****
+1 Quantities/Biasing associated with each media: 
+
+
+
+ AIR                     
+      Rho =   1.204790E-03 g/cm**3     Rlc=    30392.0     cm
+      Ae =   0.520999     MeV    Ue =    8436.06     MeV
+      Ap =   1.000000E-03 MeV    Up =    8435.55     MeV
+      dE/dx fluctuations activated for this medium, level  1
+      below the threshold for explicit secondary electron production
+     (up to  2I discrete levels, up to   2 K-edges)
+
+ ALUMINUM                
+      Rho =    2.69900     g/cm**3     Rlc=    8.89633     cm
+      Ae =   0.520999     MeV    Ue =    8436.06     MeV
+      Ap =   1.000000E-03 MeV    Up =    8435.55     MeV
+      dE/dx fluctuations activated for this medium, level  1
+      below the threshold for explicit secondary electron production
+     (up to  2I discrete levels, up to   2 K-edges)
+
+ PMMA                    
+      Rho =    1.19000     g/cm**3     Rlc=    34.0748     cm
+      Ae =   0.520999     MeV    Ue =    8436.06     MeV
+      Ap =   1.000000E-03 MeV    Up =    8435.55     MeV
+      dE/dx fluctuations activated for this medium, level  1
+      below the threshold for explicit secondary electron production
+     (up to  2I discrete levels, up to   2 K-edges)
+
+1 Correspondence of regions and EMF-FLUKA material numbers and names:
+
+       Region          EMF                     FLUKA
+
+          1 BLKBODY          0   VACUUM               1  BLCKHOLE
+          2 POWIETRZ         1   AIR                 26  AIR     
+  Prompt:
+     Ecut =  5.2100E-01 MeV,    Pcut =  1.0000E-03 MeV
+     BIAS = F,   Ray. = T,   S(q,Z) = T,  Pz(q,Z) = T,  Acolin.= F
+  Delayed:
+     Ecut =  5.2100E-01 MeV,    Pcut =  1.0000E-03 MeV
+          3 ZRODLO           1   AIR                 26  AIR     
+  Prompt:
+     Ecut =  5.2100E-01 MeV,    Pcut =  1.0000E-03 MeV
+     BIAS = F,   Ray. = T,   S(q,Z) = T,  Pz(q,Z) = T,  Acolin.= F
+  Delayed:
+     Ecut =  5.2100E-01 MeV,    Pcut =  1.0000E-03 MeV
+          4 OSLONA           2   ALUMINUM            10  ALUMINUM
+  Prompt:
+     Ecut =  5.2100E-01 MeV,    Pcut =  1.0000E-03 MeV
+     BIAS = F,   Ray. = T,   S(q,Z) = T,  Pz(q,Z) = T,  Acolin.= F
+  Delayed:
+     Ecut =  5.2100E-01 MeV,    Pcut =  1.0000E-03 MeV
+          5 TARCZA           3   PMMA                27  PMMA    
+  Prompt:
+     Ecut =  5.2100E-01 MeV,    Pcut =  1.0000E-03 MeV
+     BIAS = F,   Ray. = T,   S(q,Z) = T,  Pz(q,Z) = T,  Acolin.= F
+  Delayed:
+     Ecut =  5.2100E-01 MeV,    Pcut =  1.0000E-03 MeV
+
+ Starting location in blank common of binning data:11866935
+ Last location in blank common of binning data:    12027419
+
+ Starting location in blank common of bdrx data:12027421
+ Last location in blank common of bdrx data:    12028143
+
+ Starting location in blank common of track/coll data:12028145
+ Last location in blank common of track/coll data:    12028387
+1
+  === Output before the actual run - Particle properties: ===
+
+
+
+  === Transportable Fluka particles: ===
+
+ Particle  Number     Mass     Mean Life  Charge Baryon Discard  Decay  PDG id
+                  (GeV/c**2)      (s)            number Flag(=1) Flag
+
+ 4-HELIUM    -6    3.7273803   1.000E+18      2      4      0      1      9999
+ 3-HELIUM    -5    2.8083922   1.000E+18      2      3      0      1      9999
+ TRITON      -4    2.8089218   1.000E+18      1      3      0      1      9999
+ DEUTERON    -3    1.8756134   1.000E+18      1      2      0      1      9999
+ HEAVYION    -2    0.0000000   1.000E+18      0      0      0      1      9999
+ OPTIPHOT    -1    0.0000000   1.000E+18      0      0      0      1      9999
+ RAY          0    0.0000000    0.00          0      0      0      1      9999
+ PROTON       1    0.9382723   1.000E+18      1      1      0      1      2212
+ APROTON      2    0.9382723   1.000E+18     -1     -1      0      1     -2212
+ ELECTRON     3    0.0005110   1.000E+18     -1      0      0      1        11
+ POSITRON     4    0.0005110   1.000E+18      1      0      0      1       -11
+ NEUTRIE      5    0.0000000   1.000E+18      0      0      1      1        12
+ ANEUTRIE     6    0.0000000   1.000E+18      0      0      1      1       -12
+ PHOTON       7    0.0000000   1.000E+18      0      0      0      1        22
+ NEUTRON      8    0.9395656    889.          0      1      0      1      2112
+ ANEUTRON     9    0.9395656    889.          0     -1      0      1     -2112
+ MUON+       10    0.1056584   2.197E-06      1      0      0      1       -13
+ MUON-       11    0.1056584   2.197E-06     -1      0      0      1        13
+ KAONLONG    12    0.4976710   5.170E-08      0      0      0      1       130
+ PION+       13    0.1395699   2.603E-08      1      0      0      1       211
+ PION-       14    0.1395699   2.603E-08     -1      0      0      1      -211
+ KAON+       15    0.4936460   1.237E-08      1      0      0      1       321
+ KAON-       16    0.4936460   1.237E-08     -1      0      0      1      -321
+ LAMBDA      17    1.1156300   2.632E-10      0      1      0      1      3122
+ ALAMBDA     18    1.1156300   2.632E-10      0     -1      0      1     -3122
+ KAONSHRT    19    0.4976710   8.922E-11      0      0      0      1       310
+ SIGMA-      20    1.1974300   1.479E-10     -1      1      0      1      3112
+ SIGMA+      21    1.1893700   7.990E-11      1      1      0      1      3222
+ SIGMAZER    22    1.1925500   7.400E-20      0      1      0      1      3212
+ PIZERO      23    0.1349764   8.400E-17      0      0      0      1       111
+ KAONZERO    24    0.4976710    0.00          0      0      0      1       311
+ AKAONZER    25    0.4976710    0.00          0      0      0      1      -311
+ RESERVED    26    0.1349764   8.400E-17      0      0      0      1         0
+ NEUTRIM     27    0.0000000   1.000E+18      0      0      1      1        14
+ ANEUTRIM    28    0.0000000   1.000E+18      0      0      1      1       -14
+ RESERVED    29    0.5474500    0.00          0      0      0      1         0
+ RESERVED    30    0.0000000    0.00          0      0      0      1         0
+ ASIGMA-     31    1.1893700   7.990E-11     -1     -1      0      1     -3222
+ ASIGMAZE    32    1.1925500   7.400E-20      0     -1      0      1     -3212
+ ASIGMA+     33    1.1974300   1.479E-10      1     -1      0      1     -3112
+ XSIZERO     34    1.3149000   2.900E-10      0      1      0      1      3322
+ AXSIZERO    35    1.3149000   2.900E-10      0     -1      0      1     -3322
+ XSI-        36    1.3213200   1.639E-10     -1      1      0      1      3312
+ AXSI+       37    1.3213200   1.639E-10      1     -1      0      1     -3312
+ OMEGA-      38    1.6724300   8.220E-11     -1      1      0      1      3334
+ AOMEGA+     39    1.6724300   8.220E-11      1     -1      0      1     -3334
+ WWLOWNEU    40    0.9395656    889.          0      1      0      1      2112
+ TAU+        41    1.7770000   2.910E-13      1      0      0      1       -15
+ TAU-        42    1.7770000   2.910E-13     -1      0      0      1        15
+ NEUTRIT     43    0.0000000   1.000E+18      0      0      1      1        16
+ ANEUTRIT    44    0.0000000   1.000E+18      0      0      1      1       -16
+ D+          45    1.8693000   1.057E-12      1      0      0      1       411
+ D-          46    1.8693000   1.057E-12     -1      0      0      1      -411
+ D0          47    1.8646000   4.150E-13      0      0      0      1       421
+ D0BAR       48    1.8646000   4.150E-13      0      0      0      1      -421
+ DS+         49    1.9683000   4.900E-13      1      0      0      1       431
+ DS-         50    1.9683000   4.900E-13     -1      0      0      1      -431
+ LAMBDAC+    51    2.2849000   2.060E-13      1      1      0      1      4122
+ XSIC+       52    2.4679000   4.420E-13      1      1      0      1      4232
+ XSIC0       53    2.4710000   1.120E-13      0      1      0      1      4132
+ XSIPC+      54    2.5741000   5.000E-20      1      1      0      1      4322
+ XSIPC0      55    2.5788000   5.000E-20      0      1      0      1      4312
+ OMEGAC0     56    2.7300000   6.400E-14      0      1      0      1      4332
+ ALAMBDC-    57    2.2849000   2.060E-13     -1     -1      0      1     -4122
+ AXSIC-      58    2.4679000   4.420E-13     -1     -1      0      1     -4232
+ AXSIC0      59    2.4710000   1.120E-13      0     -1      0      1     -4132
+ AXSIPC-     60    2.5741000   5.000E-20     -1     -1      0      1     -4322
+ AXSIPC0     61    2.5788000   5.000E-20      0     -1      0      1     -4312
+ AOMEGAC0    62    2.7300000   6.400E-14      0     -1      0      1     -4332
+ RESERVED    63    0.0000000    0.00          0      0      0      1      9999
+ RESERVED    64    0.0000000    0.00          0      0      0      1      9999
+1
+  === Generalised particles (201-233)  (for scoring): === 
+
+ Generalised particle   Number
+
+ ALL-PART                 201
+ ALL-CHAR                 202
+ ALL-NEUT                 203
+ ALL-NEGA                 204
+ ALL-POSI                 205
+ NUCLEONS                 206
+ NUC&PI+-                 207
+ ENERGY                   208
+ PIONS+-                  209
+ BEAMPART                 210
+ EM-ENRGY                 211
+ MUONS                    212
+ E+&E-                    213
+ AP&AN                    214
+ KAONS                    215
+ STRANGE                  216
+ KAONS+-                  217
+ HAD-CHAR                 218
+ FISSIONS                 219
+ HE-FISS                  220
+ LE-FISS                  221
+ NEU-BALA                 222
+ HAD-NEUT                 223
+ KAONS0                   224
+ C-MESONS                 225
+ C-(A)BAR                 226
+ CHARMED                  227
+ DOSE                     228
+ UNB-ENER                 229
+ UNB-EMEN                 230
+ X-MOMENT                 231
+ Y-MOMENT                 232
+ Z-MOMENT                 233
+ ACTIVITY                 234
+ ACTOMASS                 235
+ SI1MEVNE                 236
+ HADGT20M                 237
+ NIEL-DEP                 238
+ DPA-SCO                  239
+ DOSE-EQ                  240
+ DOSE-EM                  241
+ NET-CHRG                 242
+ DOSEQLET                 243
+ RES-NIEL                 244
+ DPA-NRT                  245
+ LOWENNEU                 246
+ NTLOWENE                 247
+ ALL-IONS                 248
+ HEHAD-EQ                 249
+ THNEU-EQ                 250
+ RES-NUCL                 251
+ DOSE-H2O                 252
+ ALPHA-D                  253
+ SQBETA-D                 254
+ LGH-IONS                 255
+ HVY-IONS                 256
+ E+E-GAMM                 257
+ ANNIHRST                 258
+ ARC-DPA                  259
+ BLANK                    260
+1
+  === Output before the actual run - Beam properties ===
+
+
+
+  Fluka incident beam properties: 
+
+
+    Beam particle: ELECTRON Id:   3 (Fluka)    11 (PDG) Charge:  -1 Baryon n.:   0
+                   Mass:  5.1099906000E-04 (GeV/c^2) Mean life: 1.0000E+18 (s) Weight:  1.000    
+    Average beam momentum      :                9.2527129725E-04 (GeV/c)
+    Average beam kinetic energy:                5.4600000000E-04 (GeV)
+    Momentum deviation at FWHM (rectangular):        0.0000000 (GeV/c)
+    Beam positions uniformly distributed in the 
+    difference of two boxes centered on X, Y, Z:
+                    0.00000000       0.00000000       0.00000000     cm
+    with X,Y,Z sides (in the beam frame of reference):
+      outer one:    10.0000000       10.0000000      9.800000000E-03 cm
+      inner one:    0.00000000       0.00000000       0.00000000     cm
+    with direction (in the beam frame of reference):
+                    0.00000000       0.00000000       1.00000000    
+    and FWHM angular divergence (Isotropic   ):  *********  (mrad)
+
+    Beam reference frame (world coordinates): 
+      Beam X axis:    1.00000000       0.00000000       0.00000000    
+      Beam Y axis:    0.00000000       1.00000000       0.00000000    
+      Beam Z axis:    0.00000000       0.00000000       1.00000000    
+
+    The nominal beam position belongs to region:       3 (ZRODLO  ),
+    lattice cell:       0 (        )
+
+
+
+  === Particle transport thresholds:
+
+ Global cut-off kinetic energy for particle transport:  1.000E-04 GeV
+ The cut-off kinetic energy is superseded by individual particle thresholds if set
+
+
+   Cut-off kinetic energy for 4-HELIUM transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for 3-HELIUM transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for TRITON   transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for DEUTERON transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for PROTON   transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for APROTON  transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for ELECTRON transport defined in the Emfcut card
+
+   Cut-off kinetic energy for POSITRON transport defined in the Emfcut card
+
+   Cut-off kinetic energy for NEUTRIE  transport:  0.000E+00 GeV
+
+   Cut-off kinetic energy for ANEUTRIE transport:  0.000E+00 GeV
+
+   Cut-off kinetic energy for PHOTON   transport defined in the Emfcut card
+
+   Cut-off kinetic energy for NEUTRON  transport:  1.000E-14 GeV
+
+   Cut-off kinetic energy for ANEUTRON transport:  1.000E-05 GeV
+
+   Cut-off kinetic energy for MUON+    transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for MUON-    transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for KAONLONG transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for PION+    transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for PION-    transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for KAON+    transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for KAON-    transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for LAMBDA   transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for ALAMBDA  transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for KAONSHRT transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for SIGMA-   transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for SIGMA+   transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for SIGMAZER transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for PIZERO   transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for KAONZERO transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for AKAONZER transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for RESERVED transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for NEUTRIM  transport:  0.000E+00 GeV
+
+   Cut-off kinetic energy for ANEUTRIM transport:  0.000E+00 GeV
+
+   Cut-off kinetic energy for RESERVED transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for RESERVED transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for ASIGMA-  transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for ASIGMAZE transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for ASIGMA+  transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for XSIZERO  transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for AXSIZERO transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for XSI-     transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for AXSI+    transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for OMEGA-   transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for AOMEGA+  transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for WWLOWNEU transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for TAU+     transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for TAU-     transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for NEUTRIT  transport:  0.000E+00 GeV
+
+   Cut-off kinetic energy for ANEUTRIT transport:  0.000E+00 GeV
+
+   Cut-off kinetic energy for D+       transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for D-       transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for D0       transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for D0BAR    transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for DS+      transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for DS-      transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for LAMBDAC+ transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for XSIC+    transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for XSIC0    transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for XSIPC+   transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for XSIPC0   transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for OMEGAC0  transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for ALAMBDC- transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for AXSIC-   transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for AXSIC0   transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for AXSIPC-  transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for AXSIPC0  transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for AOMEGAC0 transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for RESERVED transport:  1.000E-04 GeV
+
+   Cut-off kinetic energy for RESERVED transport:  1.000E-04 GeV
+
+
+  "Heavy" residual transport activated
+
+
+
+  === Termination conditions: ===
+
+ Maximum cpu-time allocated for this run: 100000000000000000.00 sec
+ Minimum cpu-time reserved for output:                 10000.00 sec
+ Maximum number of beam particles to be followed:       1000000
+ Maximum number of stars to be generated:              infinite
+
+
+
+  === Multiple Coulomb scattering: ===
+
+ Moliere Coulomb scattering for primaries:   T
+ Moliere Coulomb scattering for secondaries: T
+
+ Hadrons/muons:
+ Flag for MCS check with boundary normals: F
+ Flag for Coulomb single scattering(s) at boundaries: F
+ (# of Coulomb single scattering(s) at boundaries:        1)
+ Flag for single scatterings below min. (Moliere) energy: F
+
+
+
+
+  === Electromagnetic Showers: ===
+
+ EM showers are treated by the EMF (A.Fasso`,A.Ferrari,P.R.Sala) code
+
+ Electrons/positrons:
+ Flag for MCS check with boundary normals: F
+ Flag for Coulomb single scattering(s) at boundaries: T
+ (# of Coulomb single scattering(s) at boundaries:        1)
+ Flag for single scatterings below min. (Moliere) energy: T
+
+1
+  Region        Particle   importances         RR factor   Cut off  N.A. abs.   N.A. abs.  Bias. Dow.  Bias. Dow.
+  number  Fluka part.   EM part.  Low en. n.                group     group      factor       group      factor
+
+
+       1      1.0000     1.0000     1.0000                   261       261       8.500E-01       0       1.500E+00
+
+       2      1.0000     1.0000     1.0000                   261       261       8.500E-01       0       1.500E+00
+
+       3      1.0000     1.0000     1.0000                   261       261       8.500E-01       0       1.500E+00
+
+       4      1.0000     1.0000     1.0000                   261       261       8.500E-01       0       1.500E+00
+
+       5      1.0000     1.0000     1.0000                   261       261       8.500E-01       0       1.500E+00
+
+
+ ******* "usrbin" option:
+
+   Cartesian binning n.   1  "DoseXZ    " , generalized particle n.  228
+      X coordinate: from -2.0000E+01 to  2.0000E+01 cm,   160 bins ( 2.5000E-01 cm wide)
+      Y coordinate: from -5.0000E+00 to  5.0000E+00 cm,     1 bins ( 1.0000E+01 cm wide)
+      Z coordinate: from  0.0000E+00 to  1.0000E+01 cm,   200 bins ( 5.0000E-02 cm wide)
+      data will be printed on unit  -21 (unformatted if < 0)
+      accurate deposition along the tracks requested
+      normalized (per unit volume) data will be printed at the end of the run
+
+   Cartesian binning n.   2  "EdepXZ    " , generalized particle n.  208
+      X coordinate: from -2.0000E+01 to  2.0000E+01 cm,   160 bins ( 2.5000E-01 cm wide)
+      Y coordinate: from -5.0000E+00 to  5.0000E+00 cm,     1 bins ( 1.0000E+01 cm wide)
+      Z coordinate: from  0.0000E+00 to  1.0000E+01 cm,   200 bins ( 5.0000E-02 cm wide)
+      data will be printed on unit  -21 (unformatted if < 0)
+      accurate deposition along the tracks requested
+      normalized (per unit volume) data will be printed at the end of the run
+
+   Cartesian binning n.   3  "DoseZ     " , generalized particle n.  228
+      X coordinate: from -5.0000E+00 to  5.0000E+00 cm,     1 bins ( 1.0000E+01 cm wide)
+      Y coordinate: from -5.0000E+00 to  5.0000E+00 cm,     1 bins ( 1.0000E+01 cm wide)
+      Z coordinate: from  4.9000E+00 to  6.1000E+00 cm,   240 bins ( 5.0000E-03 cm wide)
+      data will be printed on unit  -22 (unformatted if < 0)
+      accurate deposition along the tracks requested
+      normalized (per unit volume) data will be printed at the end of the run
+
+   Cartesian binning n.   4  "DosePMMA  " , generalized particle n.  228
+      X coordinate: from -5.0000E+00 to  5.0000E+00 cm,    20 bins ( 5.0000E-01 cm wide)
+      Y coordinate: from -5.0000E+00 to  5.0000E+00 cm,    20 bins ( 5.0000E-01 cm wide)
+      Z coordinate: from  5.0500E+00 to  6.0500E+00 cm,    40 bins ( 2.5000E-02 cm wide)
+      data will be printed on unit  -22 (unformatted if < 0)
+      accurate deposition along the tracks requested
+      normalized (per unit volume) data will be printed at the end of the run
+
+   Cartesian binning n.   5  "DoseTot   " , generalized particle n.  228
+      X coordinate: from -5.0000E+00 to  5.0000E+00 cm,     1 bins ( 1.0000E+01 cm wide)
+      Y coordinate: from -5.0000E+00 to  5.0000E+00 cm,     1 bins ( 1.0000E+01 cm wide)
+      Z coordinate: from  5.0500E+00 to  6.0500E+00 cm,     1 bins ( 1.0000E+00 cm wide)
+      data will be printed on unit  -22 (unformatted if < 0)
+      accurate deposition along the tracks requested
+      normalized (per unit volume) data will be printed at the end of the run
+
+
+ ******* "USRBDX" option:
+
+   Bdrx n.   1  "e_naAl    " , generalized particle n.    3, from region n.     2 to region n.     4
+      detector area:  4.0000E+02 cm**2
+      this is a one way only estimator
+      this is a current like estimator
+      linear energy binning from   0.0000E+00 to  6.0000E-04 GeV,   120 bins ( 5.0000E-06 GeV wide)
+      linear angular binning from  0.0000E+00 to  6.2832E+00 sr ,     1 bins ( 6.2832E+00 sr wide )
+      data will be printed on unit  -23 (unformatted if < 0)
+
+   Bdrx n.   2  "e_naPMMA  " , generalized particle n.    3, from region n.     4 to region n.     5
+      detector area:  1.0000E+02 cm**2
+      this is a one way only estimator
+      this is a current like estimator
+      linear energy binning from   0.0000E+00 to  6.0000E-04 GeV,   120 bins ( 5.0000E-06 GeV wide)
+      linear angular binning from  0.0000E+00 to  6.2832E+00 sr ,     1 bins ( 6.2832E+00 sr wide )
+      data will be printed on unit  -23 (unformatted if < 0)
+
+   Bdrx n.   3  "g_naPMMA  " , generalized particle n.    7, from region n.     4 to region n.     5
+      detector area:  1.0000E+02 cm**2
+      this is a one way only estimator
+      this is a current like estimator
+      linear energy binning from   0.0000E+00 to  6.0000E-04 GeV,   120 bins ( 5.0000E-06 GeV wide)
+      linear angular binning from  0.0000E+00 to  6.2832E+00 sr ,     1 bins ( 6.2832E+00 sr wide )
+      data will be printed on unit  -23 (unformatted if < 0)
+
+
+ ******* "USRCOLL"  option:
+
+
+ No user collision density estimator defined
+
+
+ ******* "USRTRACK" option:
+
+   Track n.   1  "e_PMMA    " , generalized particle n.    3, region n.     5
+      detector volume:  1.0000E+02 cm**3
+
+ Energy for Tracklength estimators is kinetic energy            
+
+      linear energy binning from   0.0000E+00 to  6.0000E-04 GeV,   120 bins ( 5.0000E-06 GeV wide)
+      data will be printed on unit  -24 (unformatted if < 0)
+
+
+ ******* "Usryield" option:
+
+
+ No user yield estimator defined
+
+
+ ******* "RESNUCLEI" option:
+
+
+ No residual nuclei estimator defined
+
+
+ ******* "Detect" option:
+
+
+ No detector defined
+
+
+
+  === Material compositions: ===
+
+ Material         Atomic           Atomic           Density          Inelastic        Elastic          Radiation        Inelastic
+ Number&Name      Number           Weight                            Scattering       Scattering       Length           Scattering
+                                                                     Length for       Length for                        Length for
+                                                                     ELECTRON at      ELECTRON at                       neutrons at
+                                                                     Beam energy      Beam energy                       Threshold
+                                                                                                                        Momentum
+
+                                                     g/cm**3            cm               cm               cm               cm
+
+    1 BLCKHOLE     0.000            0.000            0.000           0.1000E+31       0.1000E+31       0.1000E+31       0.1000E+31
+    2 VACUUM       0.000            0.000            0.000           0.1000E+31       0.1000E+31       0.1000E+31       0.1000E+31
+    3 HYDROGEN     1.000            1.008           0.8370E-04       0.1195E+35       0.1195E+35       0.7532E+06       0.8508E+09
+    4 HELIUM       2.000            4.003           0.1660E-03       0.6024E+34       0.6024E+34       0.5682E+06       0.6024E+34
+    5 BERYLLIU     4.000            9.012            1.848           0.5411E+30       0.5411E+30        35.28            17.26    
+    6 CARBON       6.000            12.01            2.000           0.5000E+30       0.5000E+30        21.35            18.23    
+    7 NITROGEN     7.000            14.01           0.1170E-02       0.8547E+33       0.8547E+33       0.3247E+05       0.3319E+05
+    8 OXYGEN       8.000            16.00           0.1330E-02       0.7519E+33       0.7519E+33       0.2574E+05       0.3013E+05
+    9 MAGNESIU     12.00            24.30            1.740           0.5747E+30       0.5747E+30        14.39            26.58    
+   10 ALUMINUM     13.00            26.98            2.699           0.3705E+30       0.3705E+30        8.896            17.24    
+   11 IRON         26.00            55.84            7.874           0.1270E+30       0.1270E+30        1.757            9.128    
+   12 COPPER       29.00            63.55            8.960           0.1116E+30       0.1116E+30        1.436            8.423    
+   13 SILVER       47.00            107.9            10.50           0.9524E+29       0.9524E+29       0.8543            10.59    
+   14 SILICON      14.00            28.09            2.329           0.4294E+30       0.4294E+30        9.370            20.38    
+   15 GOLD         79.00            197.0            19.32           0.5176E+29       0.5176E+29       0.3344            7.012    
+   16 MERCURY      80.00            200.6            13.55           0.7382E+29       0.7382E+29       0.4752            9.852    
+   17 LEAD         82.00            207.2            11.35           0.8811E+29       0.8811E+29       0.5612            12.03    
+   18 TANTALUM     73.00            180.9            16.65           0.6005E+29       0.6005E+29       0.4094            7.390    
+   19 SODIUM       11.00            22.99           0.9710           0.1030E+31       0.1030E+31        28.56            47.77    
+   20 ARGON        18.00            39.95           0.1660E-02       0.6024E+33       0.6024E+33       0.1178E+05       0.3754E+05
+   21 CALCIUM      20.00            40.08            1.550           0.6452E+30       0.6452E+30        10.42            36.39    
+   22 TIN          50.00            118.7            7.310           0.1368E+30       0.1368E+30        1.206            14.37    
+   23 TUNGSTEN     74.00            183.8            19.30           0.5181E+29       0.5181E+29       0.3504            6.172    
+   24 TITANIUM     22.00            47.87            4.540           0.2203E+30       0.2203E+30        3.560            15.11    
+   25 NICKEL       28.00            58.69            8.902           0.1123E+30       0.1123E+30        1.424            8.419    
+   26 AIR          7.262            14.55           0.1205E-02       0.8300E+33       0.8300E+33       0.3039E+05       0.3262E+05
+
+      Material        Number          Atom content    Partial Densities
+
+      CARBON           6              0.15019E-03     0.14939E-06
+      NITROGEN         7              0.78443         0.90994E-03
+      OXYGEN           8              0.21075         0.27925E-03
+      ARGON           20              0.46711E-02     0.15454E-04
+
+   27 PMMA         3.600            6.674            1.190           0.8403E+30       0.8403E+30        34.07            34.40    
+
+      Material        Number          Atom content    Partial Densities
+
+      CARBON           6              0.33333         0.71381    
+      HYDROGEN         3              0.53333         0.95845E-01
+      OXYGEN           8              0.13333         0.38035    
+
+
+
+
+
+
+
+
+
+  === Regions: materials and fields ===
+
+ Region N. and Name Material N. and Name  Magn./El. Field (on/off)
+         (Mat. N. and Name Magn./El. Field (on/off) for radioactive products)
+                                                Minimum  and  Maximum step size (cm) 
+     1  BLKBODY      1  BLCKHOLE  OFF            0.00000E+00     9.99852E+04
+                  (  1  BLCKHOLE OFF )
+     2  POWIETRZ    26  AIR       OFF            0.00000E+00     9.99852E+04
+                  ( 26  AIR      OFF )
+     3  ZRODLO      26  AIR       OFF            0.00000E+00     9.99852E+04
+                  ( 26  AIR      OFF )
+     4  OSLONA      10  ALUMINUM  OFF            0.00000E+00     9.99852E+04
+                  ( 10  ALUMINUM OFF )
+     5  TARCZA      27  PMMA      OFF            0.00000E+00     9.99852E+04
+                  ( 27  PMMA     OFF )
+
+
+  === End of the output associated with the input ===
+
+1
+ !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ !!!!!!!!!!!!!!!!!!!!!!!!!!!! FULLY ANALOGUE RUN !!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+
+ Total time used for initialization:   1.19     s
+
+
+1NUMBER OF BEAM       NUMBER OF BEAM        APPROXIMATE NUMBER    AVERAGE TIME USED     TIME LEFT (RESERVED   NUMBER OF STARS
+ PARTICLES HANDLED    PARTICLES LEFT        OF BEAM PARTICLES     BY A BEAM PARTICLE     10000.0 SECONDS      CREATED
+                                            THAT CAN STILL BE                           FOR PRINTOUT)
+                                            HANDLED
+
+ NEXT SEEDS:27C674BB       0       0       0       0       0   181CD    3039       0       0
+          1                999999                999999             5.8889389E-05         1.0000000E+30                 0       
+ NEXT SEEDS:27C674CA       0       0       0       0       0   181CD    3039       0       0
+      20000                980000                980000             8.4284949E-05         1.0000000E+30                 0       
+ NEXT SEEDS:2890E7AC       0       0       0       0       0   181CD    3039       0       0
+      40000                960000                960000             8.4195495E-05         1.0000000E+30                 0       
+ NEXT SEEDS:2958ADBA       0       0       0       0       0   181CD    3039       0       0
+      60000                940000                940000             8.4579953E-05         1.0000000E+30                 0       
+ NEXT SEEDS:2A2469B0       0       0       0       0       0   181CD    3039       0       0
+      80000                920000                920000             8.4469134E-05         1.0000000E+30                 0       
+ NEXT SEEDS:2AEC1AD0       0       0       0       0       0   181CD    3039       0       0
+     100000                900000                900000             8.4522462E-05         1.0000000E+30                 0       
+ NEXT SEEDS:2BB6162D       0       0       0       0       0   181CD    3039       0       0
+     120000                880000                880000             8.4610569E-05         1.0000000E+30                 0       
+ NEXT SEEDS:2C815DF3       0       0       0       0       0   181CD    3039       0       0
+     140000                860000                860000             8.4829027E-05         1.0000000E+30                 0       
+ NEXT SEEDS:2D501433       0       0       0       0       0   181CD    3039       0       0
+     160000                840000                840000             8.4778079E-05         1.0000000E+30                 0       
+ NEXT SEEDS:2E1AAFC7       0       0       0       0       0   181CD    3039       0       0
+     180000                820000                820000             8.4763620E-05         1.0000000E+30                 0       
+ NEXT SEEDS:2EE64F62       0       0       0       0       0   181CD    3039       0       0
+     200000                800000                800000             8.4777114E-05         1.0000000E+30                 0       
+ NEXT SEEDS:2FAFD108       0       0       0       0       0   181CD    3039       0       0
+     220000                780000                780000             8.4721919E-05         1.0000000E+30                 0       
+ NEXT SEEDS:307A0BA0       0       0       0       0       0   181CD    3039       0       0
+     240000                760000                760000             8.4647336E-05         1.0000000E+30                 0       
+ NEXT SEEDS:31427CB5       0       0       0       0       0   181CD    3039       0       0
+     260000                740000                740000             8.4705468E-05         1.0000000E+30                 0       
+ NEXT SEEDS:320F61F6       0       0       0       0       0   181CD    3039       0       0
+     280000                720000                720000             8.4796168E-05         1.0000000E+30                 0       
+ NEXT SEEDS:32DD9696       0       0       0       0       0   181CD    3039       0       0
+     300000                700000                700000             8.4838433E-05         1.0000000E+30                 0       
+ NEXT SEEDS:33A97D2A       0       0       0       0       0   181CD    3039       0       0
+     320000                680000                680000             8.4781598E-05         1.0000000E+30                 0       
+ NEXT SEEDS:3471219E       0       0       0       0       0   181CD    3039       0       0
+     340000                660000                660000             8.4793448E-05         1.0000000E+30                 0       
+ NEXT SEEDS:353CA1EC       0       0       0       0       0   181CD    3039       0       0
+     360000                640000                640000             8.4903991E-05         1.0000000E+30                 0       
+ NEXT SEEDS:360C9741       0       0       0       0       0   181CD    3039       0       0
+     380000                620000                620000             8.4905924E-05         1.0000000E+30                 0       
+ NEXT SEEDS:36D8A69A       0       0       0       0       0   181CD    3039       0       0
+     400000                600000                600000             8.4917163E-05         1.0000000E+30                 0       
+ NEXT SEEDS:37A38F90       0       0       0       0       0   181CD    3039       0       0
+     420000                580000                580000             8.4941472E-05         1.0000000E+30                 0       
+ NEXT SEEDS:386F8CAD       0       0       0       0       0   181CD    3039       0       0
+     440000                560000                560000             8.4923171E-05         1.0000000E+30                 0       
+ NEXT SEEDS:3939EC5D       0       0       0       0       0   181CD    3039       0       0
+     460000                540000                540000             8.4933487E-05         1.0000000E+30                 0       
+ NEXT SEEDS:3A05661C       0       0       0       0       0   181CD    3039       0       0
+     480000                520000                520000             8.4972222E-05         1.0000000E+30                 0       
+ NEXT SEEDS:3AD28034       0       0       0       0       0   181CD    3039       0       0
+     500000                500000                500000             8.5009459E-05         1.0000000E+30                 0       
+ NEXT SEEDS:   49801       1       0       0       0       0   181CD    3039       0       0
+     520000                480000                480000             8.5005539E-05         1.0000000E+30                 0       
+ NEXT SEEDS:  CF1CE0       1       0       0       0       0   181CD    3039       0       0
+     540000                460000                460000             8.4978414E-05         1.0000000E+30                 0       
+ NEXT SEEDS: 1979830       1       0       0       0       0   181CD    3039       0       0
+     560000                440000                440000             8.4975984E-05         1.0000000E+30                 0       
+ NEXT SEEDS: 261DE8E       1       0       0       0       0   181CD    3039       0       0
+     580000                420000                420000             8.5007318E-05         1.0000000E+30                 0       
+ NEXT SEEDS: 32E5470       1       0       0       0       0   181CD    3039       0       0
+     600000                400000                400000             8.5028921E-05         1.0000000E+30                 0       
+ NEXT SEEDS: 3FC0069       1       0       0       0       0   181CD    3039       0       0
+     620000                380000                380000             8.5055720E-05         1.0000000E+30                 0       
+ NEXT SEEDS: 4C9B9BA       1       0       0       0       0   181CD    3039       0       0
+     640000                360000                360000             8.5075163E-05         1.0000000E+30                 0       
+ NEXT SEEDS: 5966F0B       1       0       0       0       0   181CD    3039       0       0
+     660000                340000                340000             8.5028688E-05         1.0000000E+30                 0       
+ NEXT SEEDS: 65E1965       1       0       0       0       0   181CD    3039       0       0
+     680000                320000                320000             8.4988851E-05         1.0000000E+30                 0       
+ NEXT SEEDS: 7269C6D       1       0       0       0       0   181CD    3039       0       0
+     700000                300000                300000             8.5027847E-05         1.0000000E+30                 0       
+ NEXT SEEDS: 7F55A16       1       0       0       0       0   181CD    3039       0       0
+     720000                280000                280000             8.5061677E-05         1.0000000E+30                 0       
+ NEXT SEEDS: 8C48AB9       1       0       0       0       0   181CD    3039       0       0
+     740000                260000                260000             8.5043035E-05         1.0000000E+30                 0       
+ NEXT SEEDS: 98D701A       1       0       0       0       0   181CD    3039       0       0
+     760000                240000                240000             8.5068060E-05         1.0000000E+30                 0       
+ NEXT SEEDS: A59AF92       1       0       0       0       0   181CD    3039       0       0
+     780000                220000                220000             8.5061713E-05         1.0000000E+30                 0       
+ NEXT SEEDS: B244A26       1       0       0       0       0   181CD    3039       0       0
+     800000                200000                200000             8.5075969E-05         1.0000000E+30                 0       
+ NEXT SEEDS: BF0BEAF       1       0       0       0       0   181CD    3039       0       0
+     820000                180000                180000             8.5100890E-05         1.0000000E+30                 0       
+ NEXT SEEDS: CBD8252       1       0       0       0       0   181CD    3039       0       0
+     840000                160000                160000             8.5097975E-05         1.0000000E+30                 0       
+ NEXT SEEDS: D86A1FC       1       0       0       0       0   181CD    3039       0       0
+     860000                140000                140000             8.5109967E-05         1.0000000E+30                 0       
+ NEXT SEEDS: E50ACBF       1       0       0       0       0   181CD    3039       0       0
+     880000                120000                120000             8.5130162E-05         1.0000000E+30                 0       
+ NEXT SEEDS: F1E2D62       1       0       0       0       0   181CD    3039       0       0
+     900000                100000                100000             8.5132827E-05         1.0000000E+30                 0       
+ NEXT SEEDS: FE7B582       1       0       0       0       0   181CD    3039       0       0
+     920000                 80000                 80000             8.5140833E-05         1.0000000E+30                 0       
+ NEXT SEEDS:10B3CDCA       1       0       0       0       0   181CD    3039       0       0
+     940000                 60000                 60000             8.5149700E-05         1.0000000E+30                 0       
+ NEXT SEEDS:1180B86D       1       0       0       0       0   181CD    3039       0       0
+     960000                 40000                 40000             8.5141936E-05         1.0000000E+30                 0       
+ NEXT SEEDS:124B8663       1       0       0       0       0   181CD    3039       0       0
+     980000                 20000                 20000             8.5149928E-05         1.0000000E+30                 0       
+ NEXT SEEDS:131770E3       1       0       0       0       0   181CD    3039       0       0
+     999950                    50                    50             8.5166489E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3B775       1       0       0       0       0   181CD    3039       0       0
+     999951                    49                    49             8.5166541E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3B7A0       1       0       0       0       0   181CD    3039       0       0
+     999952                    48                    48             8.5166548E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3B7B1       1       0       0       0       0   181CD    3039       0       0
+     999953                    47                    47             8.5166959E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3C6E1       1       0       0       0       0   181CD    3039       0       0
+     999954                    46                    46             8.5167003E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3C778       1       0       0       0       0   181CD    3039       0       0
+     999955                    45                    45             8.5167017E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3C79A       1       0       0       0       0   181CD    3039       0       0
+     999956                    44                    44             8.5167107E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3C92A       1       0       0       0       0   181CD    3039       0       0
+     999957                    43                    43             8.5167106E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3C939       1       0       0       0       0   181CD    3039       0       0
+     999958                    42                    42             8.5167136E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3C9D4       1       0       0       0       0   181CD    3039       0       0
+     999959                    41                    41             8.5167134E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3C9E3       1       0       0       0       0   181CD    3039       0       0
+     999960                    40                    40             8.5167354E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3D4A8       1       0       0       0       0   181CD    3039       0       0
+     999961                    39                    39             8.5167391E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3D52B       1       0       0       0       0   181CD    3039       0       0
+     999962                    38                    38             8.5167382E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3D53A       1       0       0       0       0   181CD    3039       0       0
+     999963                    37                    37             8.5167381E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3D549       1       0       0       0       0   181CD    3039       0       0
+     999964                    36                    36             8.5167418E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3D624       1       0       0       0       0   181CD    3039       0       0
+     999965                    35                    35             8.5167417E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3D633       1       0       0       0       0   181CD    3039       0       0
+     999966                    34                    34             8.5167415E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3D642       1       0       0       0       0   181CD    3039       0       0
+     999967                    33                    33             8.5167407E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3D653       1       0       0       0       0   181CD    3039       0       0
+     999968                    32                    32             8.5167451E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3D74D       1       0       0       0       0   181CD    3039       0       0
+     999969                    31                    31             8.5167496E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3D7EA       1       0       0       0       0   181CD    3039       0       0
+     999970                    30                    30             8.5167494E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3D7F9       1       0       0       0       0   181CD    3039       0       0
+     999971                    29                    29             8.5167501E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3D83E       1       0       0       0       0   181CD    3039       0       0
+     999972                    28                    28             8.5167736E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3E090       1       0       0       0       0   181CD    3039       0       0
+     999973                    27                    27             8.5167826E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3E295       1       0       0       0       0   181CD    3039       0       0
+     999974                    26                    26             8.5167825E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3E2A6       1       0       0       0       0   181CD    3039       0       0
+     999975                    25                    25             8.5167824E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3E2B5       1       0       0       0       0   181CD    3039       0       0
+     999976                    24                    24             8.5168082E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3EE18       1       0       0       0       0   181CD    3039       0       0
+     999977                    23                    23             8.5168325E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3FAFB       1       0       0       0       0   181CD    3039       0       0
+     999978                    22                    22             8.5168331E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3FB1E       1       0       0       0       0   181CD    3039       0       0
+     999979                    21                    21             8.5168338E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3FB4C       1       0       0       0       0   181CD    3039       0       0
+     999980                    20                    20             8.5168336E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3FB5B       1       0       0       0       0   181CD    3039       0       0
+     999981                    19                    19             8.5168351E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3FBBE       1       0       0       0       0   181CD    3039       0       0
+     999982                    18                    18             8.5168273E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3FC90       1       0       0       0       0   181CD    3039       0       0
+     999983                    17                    17             8.5168188E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3FC9F       1       0       0       0       0   181CD    3039       0       0
+     999984                    16                    16             8.5168103E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3FCAE       1       0       0       0       0   181CD    3039       0       0
+     999985                    15                    15             8.5168017E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3FCC1       1       0       0       0       0   181CD    3039       0       0
+     999986                    14                    14             8.5167932E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3FF37       1       0       0       0       0   181CD    3039       0       0
+     999987                    13                    13             8.5167847E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3FF46       1       0       0       0       0   181CD    3039       0       0
+     999988                    12                    12             8.5167762E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3FF55       1       0       0       0       0   181CD    3039       0       0
+     999989                    11                    11             8.5167677E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3FF64       1       0       0       0       0   181CD    3039       0       0
+     999990                    10                    10             8.5167592E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E3FF75       1       0       0       0       0   181CD    3039       0       0
+     999991                     9                     9             8.5167804E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E4085B       1       0       0       0       0   181CD    3039       0       0
+     999992                     8                     8             8.5167810E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E40886       1       0       0       0       0   181CD    3039       0       0
+     999993                     7                     7             8.5167817E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E408B9       1       0       0       0       0   181CD    3039       0       0
+     999994                     6                     6             8.5167846E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E40952       1       0       0       0       0   181CD    3039       0       0
+     999995                     5                     5             8.5167845E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E40963       1       0       0       0       0   181CD    3039       0       0
+     999996                     4                     4             8.5167920E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E40B16       1       0       0       0       0   181CD    3039       0       0
+     999997                     3                     3             8.5168018E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E40D62       1       0       0       0       0   181CD    3039       0       0
+     999998                     2                     2             8.5168024E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E40D73       1       0       0       0       0   181CD    3039       0       0
+     999999                     1                     1             8.5168252E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E415A2       1       0       0       0       0   181CD    3039       0       0
+    1000000                     0                     1             8.5168251E-05         1.0000000E+30                 0       
+ NEXT SEEDS:13E415BD       1       0       0       0       0   181CD    3039       0       0
+ All cases handled by Feeder.
+1Region # name     volume         ALL-PART Star Density   BEAMPART Star Density   ENERGY        Density   EM-ENRGY      Density   
+                in cubic cm       Stars/cm**3             Stars/cm**3               GeV/cm**3               GeV/cm**3          
+                                  /one beam particle      /one beam particle      /one beam particle      /one beam particle   
+
+      1 BLKBODY  1.000000000D+00         0.000000000D+00         0.000000000D+00         3.921468451D-04         3.921468451D-04
+      2 POWIETRZ 1.000000000D+00         0.000000000D+00         0.000000000D+00         3.574528660D-05         3.574528660D-05
+      3 ZRODLO   1.000000000D+00         0.000000000D+00         0.000000000D+00         7.718724266D-08         7.718724266D-08
+      4 OSLONA   1.000000000D+00         0.000000000D+00         0.000000000D+00         1.122320440D-04         1.122320440D-04
+      5 TARCZA   1.000000000D+00         0.000000000D+00         0.000000000D+00         5.798637028D-06         5.798637028D-06
+
+ Total (integrated over volume):         0.000000000D+00         0.000000000D+00         5.460000000D-04         5.460000000D-04
+
+ ***** Next control card *****   STOP       0.000       0.000       0.000       0.000       0.000       0.000                
+
+
+ **** Total number of not-performed scatterings in EMF  :          0
+ **** Total number of scatterings with no  LDA  in EMF  :     599426
+ **** Ratio of rejected/accepted samplings from the Moliere's distribution in EMF  :   0.0000
+ **** ( Total multiple scatterings: 1.8686E+07: Total single scatterings: 2.7030E+06 )
+
+
+
+
+
+ * ========================================================================== *
+ * ====       Summary of FLUKA v4 run (Copyright (C) 2020 CERN)          ==== *
+ * ========================================================================== *
+
+
+
+  Total number of primaries run:        1000000 for a weight of: 1.000000E+06
+  !!! Please remember that all results are normalized  per unit weight !!!
+  The main stack maximum occupancy was          1 out of      70000 available
+
+
+  Total number of inelastic interactions (stars):                 0
+  Total weight of the inelastic interactions (stars):  0.000000E+00
+
+
+  Total number of elastic interactions:                 0
+  Total weight of the elastic interactions:  0.000000E+00
+
+
+  Total number of low energy neutron interactions:                  0
+  Total weight of the low energy neutron interactions: 0.000000E+00
+
+  Total CPU time used to follow all primary particles:   8.517E+01 seconds of:                                                   
+  Average CPU time used to follow a primary particle:    8.517E-05 seconds of:                                                   
+  Maximum CPU time used to follow a primary particle:    5.417E-04 seconds of:                                                   
+  Residual CPU time left:                                1.000E+30 seconds of:                                                   
+
+
+   5.4600E-04  (100.%) GeV available per beam particle divided into
+ Prompt radiation      Radioactive decays
+   0.0000E+00  ( 0.0%)   0.0000E+00 ( 0.0%) GeV hadron and muon dE/dx
+   1.5385E-04  (28.2%)   0.0000E+00 ( 0.0%) GeV electro-magnetic showers
+   0.0000E+00  ( 0.0%)   0.0000E+00 ( 0.0%) GeV nuclear recoils and heavy fragments
+   0.0000E+00  ( 0.0%)   0.0000E+00 ( 0.0%) GeV particles below threshold
+   0.0000E+00  ( 0.0%)   0.0000E+00 ( 0.0%) GeV residual excitation energy
+   0.0000E+00  ( 0.0%)   0.0000E+00 ( 0.0%) GeV low energy neutrons
+   3.9215E-04  (71.8%)   0.0000E+00 ( 0.0%) GeV particles escaping the system
+   0.0000E+00  ( 0.0%)   0.0000E+00 ( 0.0%) GeV particles discarded
+   0.0000E+00  ( 0.0%)   0.0000E+00 ( 0.0%) GeV particles out of time limit
+  -5.2887E-16  (-0.0%)                      GeV missing
+
+
+
+
+
+ * ========================================================================== *
+ * ======        End of FLUKA v4 run (Copyright (C) 2020 CERN)         ====== *
+ * ========================================================================== *
+
+
+  **** This version might be obsolete.  ****
+  **** Please contact the FLUKA list    ****
+  **** or look for an updated version   ****
+  **** at http://fluka.cern             ****
+

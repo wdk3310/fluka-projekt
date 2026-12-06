@@ -1,0 +1,7 @@
+*~
+*_fort.*
+*.log
+*.err
+ran*
+fluka_*/
+stare/
