@@ -18,7 +18,7 @@
 
 1  *********************************************************************
 
-   FLUKA Version 4-3.4        by CERN   DATE: 12/06/26    TIME: 17:10:56
+   FLUKA Version 4-3.4        by CERN   DATE: 12/07/26    TIME:  2:20:04
 
    MD5SUM      : 05ac4aa678b59e534a18fa024edad225
    SHA256      : 9abf3ff48ac277e882ced5ae3001c7f61c809be7
@@ -175,7 +175,7 @@ OSLONA        5 +        shl_b
 GEOEND                                                                          
 
 
- Total time used for geometry initialization:  3.914E-03 s
+ Total time used for geometry initialization:  4.888E-03 s
 
 
 
@@ -208,7 +208,7 @@ GEOEND
 
  ***** Next control card *****   RANDOMIZ   1.000       24.00       0.000       0.000       0.000       0.000                
 
- RM64 INITIALIZED:          24     12345   860746465        33
+ RM64 INITIALIZED:          24     12345   618195140       111
 
  ***** Next control card *****   ASSIGNMA   1.000       1.000       0.000       0.000       0.000       0.000                
 
@@ -219,7 +219,7 @@ GEOEND
  ***** Next control card *****   ASSIGNMA   30.00       3.000       0.000       0.000       0.000       0.000                
 
 
- ***** Next control card *****   ASSIGNMA   26.00       4.000       0.000       0.000       0.000       0.000                
+ ***** Next control card *****   ASSIGNMA   17.00       4.000       0.000       0.000       0.000       0.000                
 
 
  ***** Next control card *****   ASSIGNMA   27.00       5.000       0.000       0.000       0.000       0.000                
@@ -228,7 +228,7 @@ GEOEND
  ***** Next control card *****   ASSIGNMA   17.00       6.000       0.000       0.000       0.000       0.000                
 
 
- ***** Next control card *****   ASSIGNMA   17.00       7.000       0.000       0.000       0.000       0.000                
+ ***** Next control card *****   ASSIGNMA   26.00       7.000       0.000       0.000       0.000       0.000                
 
 
  ***** Next control card *****   EMFCUT   -1.0000E-05  1.0000E-06   0.000       2.000       5.000       0.000                
@@ -304,7 +304,7 @@ GEOEND
 
 
 
- Total time used for input reading:  9.736E-03 s
+ Total time used for input reading:  8.382E-03 s
 
 
 
@@ -723,60 +723,6 @@ File Version:_    43.0
  **** f_Fano = 7.889E+00, Z_Fano = 4.603E+01                          ****
  **** Nuclear finite size effects requested and implemented ****
 
- **** Subroutine Mulmix: medium n.   27 ****
-
- Number of elements =   3,  Density=    1.19000     (g/cm**3)
-0  I         Z              Pa            F_i            Rho_i 
- Index    Atomic         Atomic       Proportion     Proportion 
-          Number         Weight        by Number      by weight 
-
-    1    6.00000        12.0107       0.333333       0.713810    
-    2    1.00000        1.00794       0.533333       9.584488E-02
-    3    8.00000        15.9994       0.133333       0.380345    
-
- ZTILDE,AE1O3,BLCCRA=   6.68354E+00   2.51981E+00   7.93774E-03
-
- ZTILDE,AE1O3,BLCCRE=   5.56216E+00   2.51981E+00   8.03256E-03
- BLCC,XCC,TFFLU0,XR0FLU=   7.21136E+03   7.67711E-04   9.28421E-04   4.05164E-05
- BLCCE,XCCE,TFEMF0,XR0EMF=   8.65438E+03   8.30721E-01   2.31141E-03   8.47227E-02
- Particle n.:   -6  Ecutm (prim. & sec.) =   3.727     GeV   3.727     GeV,    Hthnsz =  1.0000E+30 GeV
- Particle n.:   -5  Ecutm (prim. & sec.) =   2.808     GeV   2.808     GeV,    Hthnsz =  1.0000E+30 GeV
- Particle n.:   -4  Ecutm (prim. & sec.) =   2.809     GeV   2.809     GeV,    Hthnsz =  1.0000E+30 GeV
- Particle n.:   -3  Ecutm (prim. & sec.) =   1.876     GeV   1.876     GeV,    Hthnsz =  1.0000E+30 GeV
- Particle n.:    1  Ecutm (prim. & sec.) =  0.9383     GeV  0.9383     GeV,    Hthnsz =  0.9387     GeV
- Particle n.:    2  Ecutm (prim. & sec.) =  0.9383     GeV  0.9383     GeV,    Hthnsz =  0.9387     GeV
- Particle n.:    3  Ecutm (prim. & sec.) =  5.1376E-04 GeV  5.1376E-04 GeV,    Hthnsz =  1.0000E+30 GeV
- Particle n.:    4  Ecutm (prim. & sec.) =  5.1376E-04 GeV  5.1376E-04 GeV,    Hthnsz =  1.0000E+30 GeV
- Particle n.:   10  Ecutm (prim. & sec.) =  0.1057     GeV  0.1057     GeV,    Hthnsz =  0.1091     GeV
- Particle n.:   11  Ecutm (prim. & sec.) =  0.1057     GeV  0.1057     GeV,    Hthnsz =  0.1091     GeV
- Particle n.:   13  Ecutm (prim. & sec.) =  0.1396     GeV  0.1396     GeV,    Hthnsz =  0.1422     GeV
- Particle n.:   14  Ecutm (prim. & sec.) =  0.1396     GeV  0.1396     GeV,    Hthnsz =  0.1422     GeV
- Particle n.:   15  Ecutm (prim. & sec.) =  0.4936     GeV  0.4936     GeV,    Hthnsz =  0.4944     GeV
- Particle n.:   16  Ecutm (prim. & sec.) =  0.4936     GeV  0.4936     GeV,    Hthnsz =  0.4944     GeV
- Particle n.:   20  Ecutm (prim. & sec.) =   1.197     GeV   1.197     GeV,    Hthnsz =   1.198     GeV
- Particle n.:   21  Ecutm (prim. & sec.) =   1.189     GeV   1.189     GeV,    Hthnsz =   1.190     GeV
- Particle n.:   31  Ecutm (prim. & sec.) =   1.189     GeV   1.189     GeV,    Hthnsz =   1.190     GeV
- Particle n.:   33  Ecutm (prim. & sec.) =   1.197     GeV   1.197     GeV,    Hthnsz =   1.198     GeV
- Particle n.:   36  Ecutm (prim. & sec.) =   1.321     GeV   1.321     GeV,    Hthnsz =   1.322     GeV
- Particle n.:   37  Ecutm (prim. & sec.) =   1.321     GeV   1.321     GeV,    Hthnsz =   1.322     GeV
- Particle n.:   38  Ecutm (prim. & sec.) =   1.672     GeV   1.672     GeV,    Hthnsz =   1.673     GeV
- Particle n.:   39  Ecutm (prim. & sec.) =   1.672     GeV   1.672     GeV,    Hthnsz =   1.673     GeV
- Particle n.:   41  Ecutm (prim. & sec.) =   1.777     GeV   1.777     GeV,    Hthnsz =  1.0000E+30 GeV
- Particle n.:   42  Ecutm (prim. & sec.) =   1.777     GeV   1.777     GeV,    Hthnsz =  1.0000E+30 GeV
- Particle n.:   45  Ecutm (prim. & sec.) =   1.869     GeV   1.869     GeV,    Hthnsz =  1.0000E+30 GeV
- Particle n.:   46  Ecutm (prim. & sec.) =   1.869     GeV   1.869     GeV,    Hthnsz =  1.0000E+30 GeV
- Particle n.:   49  Ecutm (prim. & sec.) =   1.968     GeV   1.968     GeV,    Hthnsz =  1.0000E+30 GeV
- Particle n.:   50  Ecutm (prim. & sec.) =   1.968     GeV   1.968     GeV,    Hthnsz =  1.0000E+30 GeV
- Particle n.:   51  Ecutm (prim. & sec.) =   2.285     GeV   2.285     GeV,    Hthnsz =  1.0000E+30 GeV
- Particle n.:   52  Ecutm (prim. & sec.) =   2.468     GeV   2.468     GeV,    Hthnsz =  1.0000E+30 GeV
- Particle n.:   54  Ecutm (prim. & sec.) =   2.574     GeV   2.574     GeV,    Hthnsz =  1.0000E+30 GeV
- Particle n.:   57  Ecutm (prim. & sec.) =   2.285     GeV   2.285     GeV,    Hthnsz =  1.0000E+30 GeV
- Particle n.:   58  Ecutm (prim. & sec.) =   2.468     GeV   2.468     GeV,    Hthnsz =  1.0000E+30 GeV
- Particle n.:   60  Ecutm (prim. & sec.) =   2.574     GeV   2.574     GeV,    Hthnsz =  1.0000E+30 GeV
- **** Atomic electron contribution accounted via the Fano correction  ****
- **** f_Fano = 9.701E+00, Z_Fano = 5.852E+00                          ****
- **** Nuclear finite size effects requested and implemented ****
-
  **** Subroutine Mulmix: medium n.   17 ****
 
  Number of elements =   1,  Density=    11.3500     (g/cm**3)
@@ -831,6 +777,60 @@ File Version:_    43.0
  Particle n.:   60  Ecutm (prim. & sec.) =   2.574     GeV   2.574     GeV,    Hthnsz =  1.0000E+30 GeV
  **** Atomic electron contribution accounted via the Fano correction  ****
  **** f_Fano = 7.452E+00, Z_Fano = 8.200E+01                          ****
+ **** Nuclear finite size effects requested and implemented ****
+
+ **** Subroutine Mulmix: medium n.   27 ****
+
+ Number of elements =   3,  Density=    1.19000     (g/cm**3)
+0  I         Z              Pa            F_i            Rho_i 
+ Index    Atomic         Atomic       Proportion     Proportion 
+          Number         Weight        by Number      by weight 
+
+    1    6.00000        12.0107       0.333333       0.713810    
+    2    1.00000        1.00794       0.533333       9.584488E-02
+    3    8.00000        15.9994       0.133333       0.380345    
+
+ ZTILDE,AE1O3,BLCCRA=   6.68354E+00   2.51981E+00   7.93774E-03
+
+ ZTILDE,AE1O3,BLCCRE=   5.56216E+00   2.51981E+00   8.03256E-03
+ BLCC,XCC,TFFLU0,XR0FLU=   7.21136E+03   7.67711E-04   9.28421E-04   4.05164E-05
+ BLCCE,XCCE,TFEMF0,XR0EMF=   8.65438E+03   8.30721E-01   2.31141E-03   8.47227E-02
+ Particle n.:   -6  Ecutm (prim. & sec.) =   3.727     GeV   3.727     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   -5  Ecutm (prim. & sec.) =   2.808     GeV   2.808     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   -4  Ecutm (prim. & sec.) =   2.809     GeV   2.809     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   -3  Ecutm (prim. & sec.) =   1.876     GeV   1.876     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:    1  Ecutm (prim. & sec.) =  0.9383     GeV  0.9383     GeV,    Hthnsz =  0.9387     GeV
+ Particle n.:    2  Ecutm (prim. & sec.) =  0.9383     GeV  0.9383     GeV,    Hthnsz =  0.9387     GeV
+ Particle n.:    3  Ecutm (prim. & sec.) =  5.1376E-04 GeV  5.1376E-04 GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:    4  Ecutm (prim. & sec.) =  5.1376E-04 GeV  5.1376E-04 GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   10  Ecutm (prim. & sec.) =  0.1057     GeV  0.1057     GeV,    Hthnsz =  0.1091     GeV
+ Particle n.:   11  Ecutm (prim. & sec.) =  0.1057     GeV  0.1057     GeV,    Hthnsz =  0.1091     GeV
+ Particle n.:   13  Ecutm (prim. & sec.) =  0.1396     GeV  0.1396     GeV,    Hthnsz =  0.1422     GeV
+ Particle n.:   14  Ecutm (prim. & sec.) =  0.1396     GeV  0.1396     GeV,    Hthnsz =  0.1422     GeV
+ Particle n.:   15  Ecutm (prim. & sec.) =  0.4936     GeV  0.4936     GeV,    Hthnsz =  0.4944     GeV
+ Particle n.:   16  Ecutm (prim. & sec.) =  0.4936     GeV  0.4936     GeV,    Hthnsz =  0.4944     GeV
+ Particle n.:   20  Ecutm (prim. & sec.) =   1.197     GeV   1.197     GeV,    Hthnsz =   1.198     GeV
+ Particle n.:   21  Ecutm (prim. & sec.) =   1.189     GeV   1.189     GeV,    Hthnsz =   1.190     GeV
+ Particle n.:   31  Ecutm (prim. & sec.) =   1.189     GeV   1.189     GeV,    Hthnsz =   1.190     GeV
+ Particle n.:   33  Ecutm (prim. & sec.) =   1.197     GeV   1.197     GeV,    Hthnsz =   1.198     GeV
+ Particle n.:   36  Ecutm (prim. & sec.) =   1.321     GeV   1.321     GeV,    Hthnsz =   1.322     GeV
+ Particle n.:   37  Ecutm (prim. & sec.) =   1.321     GeV   1.321     GeV,    Hthnsz =   1.322     GeV
+ Particle n.:   38  Ecutm (prim. & sec.) =   1.672     GeV   1.672     GeV,    Hthnsz =   1.673     GeV
+ Particle n.:   39  Ecutm (prim. & sec.) =   1.672     GeV   1.672     GeV,    Hthnsz =   1.673     GeV
+ Particle n.:   41  Ecutm (prim. & sec.) =   1.777     GeV   1.777     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   42  Ecutm (prim. & sec.) =   1.777     GeV   1.777     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   45  Ecutm (prim. & sec.) =   1.869     GeV   1.869     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   46  Ecutm (prim. & sec.) =   1.869     GeV   1.869     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   49  Ecutm (prim. & sec.) =   1.968     GeV   1.968     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   50  Ecutm (prim. & sec.) =   1.968     GeV   1.968     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   51  Ecutm (prim. & sec.) =   2.285     GeV   2.285     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   52  Ecutm (prim. & sec.) =   2.468     GeV   2.468     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   54  Ecutm (prim. & sec.) =   2.574     GeV   2.574     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   57  Ecutm (prim. & sec.) =   2.285     GeV   2.285     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   58  Ecutm (prim. & sec.) =   2.468     GeV   2.468     GeV,    Hthnsz =  1.0000E+30 GeV
+ Particle n.:   60  Ecutm (prim. & sec.) =   2.574     GeV   2.574     GeV,    Hthnsz =  1.0000E+30 GeV
+ **** Atomic electron contribution accounted via the Fano correction  ****
+ **** f_Fano = 9.701E+00, Z_Fano = 5.852E+00                          ****
  **** Nuclear finite size effects requested and implemented ****
 
  **** Isotope tabulation data start     at location 10219573 and end at 10246346 (I*4 addr.) ****
@@ -985,15 +985,12 @@ File Version:_    43.0
    ***** Restricted bremsstrahlung energy loss added          *****
    ***** Exp. bremsstrahlung activated above   3.3333E-05 GeV *****
 
- Material n.    27(PMMA    ) matched to PMMA    
 
+ *****   dp/dx : material number  17 "LEAD    "    *****
 
-
- *****   dp/dx : material number  27 "PMMA    "    *****
-
-   ***** Average excitation energy : 7.4000E+01 eV, weighted Z/A : 5.3938E-01                *****
+   ***** Average excitation energy : 8.2300E+02 eV, weighted Z/A : 3.9575E-01                *****
    ***** Sternheimer density effect parameters:                                              *****
-   ***** X0 =   0.1824, X1 =   2.6681, C =  -3.3297, A =   0.1143 m =   3.3836 D0 =   0.0000 *****
+   ***** X0 =   0.3776, X1 =   3.8073, C =  -6.2018, A =   0.0936 m =   3.1608 D0 =   0.1400 *****
 
    ***** Restricted energy loss tabulated in    269 intervals *****
    ***** Delta ray production activated above  1.0000E-04 GeV *****
@@ -1007,12 +1004,15 @@ File Version:_    43.0
    ***** Restricted bremsstrahlung energy loss added          *****
    ***** Exp. bremsstrahlung activated above   3.3333E-05 GeV *****
 
+ Material n.    27(PMMA    ) matched to PMMA    
 
- *****   dp/dx : material number  17 "LEAD    "    *****
 
-   ***** Average excitation energy : 8.2300E+02 eV, weighted Z/A : 3.9575E-01                *****
+
+ *****   dp/dx : material number  27 "PMMA    "    *****
+
+   ***** Average excitation energy : 7.4000E+01 eV, weighted Z/A : 5.3938E-01                *****
    ***** Sternheimer density effect parameters:                                              *****
-   ***** X0 =   0.3776, X1 =   3.8073, C =  -6.2018, A =   0.0936 m =   3.1608 D0 =   0.1400 *****
+   ***** X0 =   0.1824, X1 =   2.6681, C =  -3.3297, A =   0.1143 m =   3.3836 D0 =   0.0000 *****
 
    ***** Restricted energy loss tabulated in    269 intervals *****
    ***** Delta ray production activated above  1.0000E-04 GeV *****
@@ -1099,7 +1099,7 @@ File Version:_    43.0
  *****  end at location  12196976 (I*4 addresses) for this medium *****
 
 
- *****  Sigtab : material number   3 "HYDROGEN"    *****
+ *****  Sigtab : material number  17 "LEAD    "    *****
 
  *****  Muon photonuclear interac. requested       *****
 
@@ -1107,7 +1107,7 @@ File Version:_    43.0
  *****  end at location  12205932 (I*4 addresses) for this medium *****
 
 
- *****  Sigtab : material number  27 "PMMA    "    *****
+ *****  Sigtab : material number   3 "HYDROGEN"    *****
 
  *****  Muon photonuclear interac. requested       *****
 
@@ -1115,7 +1115,7 @@ File Version:_    43.0
  *****  end at location  12214888 (I*4 addresses) for this medium *****
 
 
- *****  Sigtab : material number  17 "LEAD    "    *****
+ *****  Sigtab : material number  27 "PMMA    "    *****
 
  *****  Muon photonuclear interac. requested       *****
 
@@ -1136,17 +1136,17 @@ File Version:_    43.0
     Chem. sym. :  C, Z =  6., A =    12.011, PZ =  1.50191E-04 , RHOZ =  1.49394E-07
     Chem. sym. : Cs, Z = 55., A =   132.905, PZ =  5.00000E-01 , RHOZ =  3.14978E+00
     Chem. sym. : Cl, Z = 17., A =    35.453, PZ =  5.00000E-01 , RHOZ =  8.40218E-01
+    Chem. sym. : Pb, Z = 82., A =   207.200, PZ =  1.00000E+00 , RHOZ =  1.13500E+01
     Chem. sym. :  O, Z =  8., A =    15.999, PZ =  1.33333E-01 , RHOZ =  3.80345E-01
     Chem. sym. :  C, Z =  6., A =    12.011, PZ =  3.33333E-01 , RHOZ =  7.13810E-01
     Chem. sym. :  H, Z =  1., A =     1.008, PZ =  5.33333E-01 , RHOZ =  9.58449E-02
-    Chem. sym. : Pb, Z = 82., A =   207.200, PZ =  1.00000E+00 , RHOZ =  1.13500E+01
  Electron Xsecs for EMF medium #     1(AIR     ) tabulated in    469 intervals
  Min kin. energy  1.000E-05 (GeV)Max kin. energy   8.44     (GeV)
  Electron Xsecs for EMF medium #     2(CSCL    ) tabulated in    469 intervals
  Min kin. energy  1.000E-05 (GeV)Max kin. energy   8.44     (GeV)
- Electron Xsecs for EMF medium #     3(PMMA    ) tabulated in    469 intervals
+ Electron Xsecs for EMF medium #     3(LEAD    ) tabulated in    469 intervals
  Min kin. energy  1.000E-05 (GeV)Max kin. energy   8.44     (GeV)
- Electron Xsecs for EMF medium #     4(LEAD    ) tabulated in    469 intervals
+ Electron Xsecs for EMF medium #     4(PMMA    ) tabulated in    469 intervals
  Min kin. energy  1.000E-05 (GeV)Max kin. energy   8.44     (GeV)
 
  ***** EMF   tabulations in blank common start at  location12301124 *****
@@ -1161,12 +1161,12 @@ File Version:_    43.0
   **** Lowest energy bin above it #         186  ****
 
   **** Fluorescence X-ray production requested for Emf medium #           3  ****
-  **** Maximum K-edge energy   5.37279993E-04  MeV ****
-  **** Lowest energy bin above it #           0  ****
-
-  **** Fluorescence X-ray production requested for Emf medium #           4  ****
   **** Maximum K-edge energy   8.82899985E-02  MeV ****
   **** Lowest energy bin above it #         231  ****
+
+  **** Fluorescence X-ray production requested for Emf medium #           4  ****
+  **** Maximum K-edge energy   5.37279993E-04  MeV ****
+  **** Lowest energy bin above it #           0  ****
 1 Quantities/Biasing associated with each media: 
 
 
@@ -1187,16 +1187,16 @@ File Version:_    43.0
       below the threshold for explicit secondary electron production
      (up to  2I discrete levels, up to   2 K-edges)
 
- PMMA                    
-      Rho =    1.19000     g/cm**3     Rlc=    34.0748     cm
+ LEAD                    
+      Rho =    11.3500     g/cm**3     Rlc=   0.561207     cm
       Ae =   0.520999     MeV    Ue =    8436.98     MeV
       Ap =   1.000000E-03 MeV    Up =    8436.47     MeV
       dE/dx fluctuations activated for this medium, level  1
       below the threshold for explicit secondary electron production
      (up to  2I discrete levels, up to   2 K-edges)
 
- LEAD                    
-      Rho =    11.3500     g/cm**3     Rlc=   0.561207     cm
+ PMMA                    
+      Rho =    1.19000     g/cm**3     Rlc=    34.0748     cm
       Ae =   0.520999     MeV    Ue =    8436.98     MeV
       Ap =   1.000000E-03 MeV    Up =    8436.47     MeV
       dE/dx fluctuations activated for this medium, level  1
@@ -1220,25 +1220,25 @@ File Version:_    43.0
      BIAS = F,   Ray. = T,   S(q,Z) = T,  Pz(q,Z) = T,  Acolin.= F
   Delayed:
      Ecut =  5.2100E-01 MeV,    Pcut =  1.0000E-03 MeV
-          4 KOLIMAT          1   AIR                 26  AIR     
+          4 KOLIMAT          3   LEAD                17  LEAD    
   Prompt:
      Ecut =  5.2100E-01 MeV,    Pcut =  1.0000E-03 MeV
      BIAS = F,   Ray. = T,   S(q,Z) = T,  Pz(q,Z) = T,  Acolin.= F
   Delayed:
      Ecut =  5.2100E-01 MeV,    Pcut =  1.0000E-03 MeV
-          5 FANTOM           3   PMMA                27  PMMA    
+          5 FANTOM           4   PMMA                27  PMMA    
   Prompt:
      Ecut =  5.2100E-01 MeV,    Pcut =  1.0000E-03 MeV
      BIAS = F,   Ray. = T,   S(q,Z) = T,  Pz(q,Z) = T,  Acolin.= F
   Delayed:
      Ecut =  5.2100E-01 MeV,    Pcut =  1.0000E-03 MeV
-          6 KAPSULA          4   LEAD                17  LEAD    
+          6 KAPSULA          3   LEAD                17  LEAD    
   Prompt:
      Ecut =  6.1100E-01 MeV,    Pcut =  1.0000E-03 MeV
      BIAS = F,   Ray. = T,   S(q,Z) = T,  Pz(q,Z) = T,  Acolin.= F
   Delayed:
      Ecut =  6.1100E-01 MeV,    Pcut =  1.0000E-03 MeV
-          7 OSLONA           4   LEAD                17  LEAD    
+          7 OSLONA           1   AIR                 26  AIR     
   Prompt:
      Ecut =  6.1100E-01 MeV,    Pcut =  1.0000E-03 MeV
      BIAS = F,   Ray. = T,   S(q,Z) = T,  Pz(q,Z) = T,  Acolin.= F
@@ -1827,14 +1827,14 @@ File Version:_    43.0
                   ( 26  AIR      OFF )
      3  ZRODLO      30  CSCL      OFF            0.00000E+00     9.99852E+04
                   ( 30  CSCL     OFF )
-     4  KOLIMAT     26  AIR       OFF            0.00000E+00     9.99852E+04
-                  ( 26  AIR      OFF )
+     4  KOLIMAT     17  LEAD      OFF            0.00000E+00     9.99852E+04
+                  ( 17  LEAD     OFF )
      5  FANTOM      27  PMMA      OFF            0.00000E+00     9.99852E+04
                   ( 27  PMMA     OFF )
      6  KAPSULA     17  LEAD      OFF            0.00000E+00     9.99852E+04
                   ( 17  LEAD     OFF )
-     7  OSLONA      17  LEAD      OFF            0.00000E+00     9.99852E+04
-                  ( 17  LEAD     OFF )
+     7  OSLONA      26  AIR       OFF            0.00000E+00     9.99852E+04
+                  ( 26  AIR      OFF )
 
 
   === End of the output associated with the input ===
@@ -1845,7 +1845,7 @@ File Version:_    43.0
  !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 
- Total time used for initialization:   2.83     s
+ Total time used for initialization:   2.84     s
 
 
 1NUMBER OF BEAM       NUMBER OF BEAM        APPROXIMATE NUMBER    AVERAGE TIME USED     TIME LEFT (RESERVED   NUMBER OF STARS
@@ -1853,231 +1853,231 @@ File Version:_    43.0
                                             THAT CAN STILL BE                           FOR PRINTOUT)
                                             HANDLED
 
- NEXT SEEDS:334DF2E1      21       0       0       0       0      18    3039       0       0
-          1               4999999               4999999             4.5156479E-04         1.0000000E+30                 0       
- NEXT SEEDS:334DF8BC      21       0       0       0       0      18    3039       0       0
-     100000               4900000               4900000             4.7143947E-04         1.0000000E+30                 0       
- NEXT SEEDS: 52850A9      22       0       0       0       0      18    3039       0       0
-     200000               4800000               4800000             4.7117662E-04         1.0000000E+30                 0       
- NEXT SEEDS:129A3556      22       0       0       0       0      18    3039       0       0
-     300000               4700000               4700000             4.7133518E-04         1.0000000E+30                 0       
- NEXT SEEDS:200D35DF      22       0       0       0       0      18    3039       0       0
-     400000               4600000               4600000             4.7143721E-04         1.0000000E+30                 0       
- NEXT SEEDS:2D849BBF      22       0       0       0       0      18    3039       0       0
-     500000               4500000               4500000             4.7170907E-04         1.0000000E+30                 0       
- NEXT SEEDS:3B098E3A      22       0       0       0       0      18    3039       0       0
-     600000               4400000               4400000             4.7176849E-04         1.0000000E+30                 0       
- NEXT SEEDS: CED561B      23       0       0       0       0      18    3039       0       0
-     700000               4300000               4300000             4.7164023E-04         1.0000000E+30                 0       
- NEXT SEEDS:1A5C363A      23       0       0       0       0      18    3039       0       0
-     800000               4200000               4200000             4.7154640E-04         1.0000000E+30                 0       
- NEXT SEEDS:27CB68BF      23       0       0       0       0      18    3039       0       0
-     900000               4100000               4100000             4.7125318E-04         1.0000000E+30                 0       
- NEXT SEEDS:3529FBBC      23       0       0       0       0      18    3039       0       0
-    1000000               4000000               4000000             4.7122476E-04         1.0000000E+30                 0       
- NEXT SEEDS: 6FDA9B7      24       0       0       0       0      18    3039       0       0
-    1100000               3900000               3900000             4.7117329E-04         1.0000000E+30                 0       
- NEXT SEEDS:146C725A      24       0       0       0       0      18    3039       0       0
-    1200000               3800000               3800000             4.7112236E-04         1.0000000E+30                 0       
- NEXT SEEDS:21D60FB3      24       0       0       0       0      18    3039       0       0
-    1300000               3700000               3700000             4.7107945E-04         1.0000000E+30                 0       
- NEXT SEEDS:2F42ADB3      24       0       0       0       0      18    3039       0       0
-    1400000               3600000               3600000             4.7093447E-04         1.0000000E+30                 0       
- NEXT SEEDS: 10A1072      25       0       0       0       0      18    3039       0       0
-    1500000               3500000               3500000             4.6815810E-04         1.0000000E+30                 0       
- NEXT SEEDS: E8A8276      25       0       0       0       0      18    3039       0       0
-    1600000               3400000               3400000             4.6839098E-04         1.0000000E+30                 0       
- NEXT SEEDS:1C012841      25       0       0       0       0      18    3039       0       0
-    1700000               3300000               3300000             4.6848257E-04         1.0000000E+30                 0       
- NEXT SEEDS:296BBDD1      25       0       0       0       0      18    3039       0       0
-    1800000               3200000               3200000             4.6851171E-04         1.0000000E+30                 0       
- NEXT SEEDS:36CD0C3F      25       0       0       0       0      18    3039       0       0
-    1900000               3100000               3100000             4.6862679E-04         1.0000000E+30                 0       
- NEXT SEEDS: 8A0CB09      26       0       0       0       0      18    3039       0       0
-    2000000               3000000               3000000             4.6879591E-04         1.0000000E+30                 0       
- NEXT SEEDS:161FD2FA      26       0       0       0       0      18    3039       0       0
-    2100000               2900000               2900000             4.6886142E-04         1.0000000E+30                 0       
- NEXT SEEDS:238B3AC0      26       0       0       0       0      18    3039       0       0
-    2200000               2800000               2800000             4.6895007E-04         1.0000000E+30                 0       
- NEXT SEEDS:30F818C0      26       0       0       0       0      18    3039       0       0
-    2300000               2700000               2700000             4.6904285E-04         1.0000000E+30                 0       
- NEXT SEEDS: 2CEE8C7      27       0       0       0       0      18    3039       0       0
-    2400000               2600000               2600000             4.6905542E-04         1.0000000E+30                 0       
- NEXT SEEDS:1032710E      27       0       0       0       0      18    3039       0       0
-    2500000               2500000               2500000             4.6911253E-04         1.0000000E+30                 0       
- NEXT SEEDS:1DA190EA      27       0       0       0       0      18    3039       0       0
-    2600000               2400000               2400000             4.6687940E-04         1.0000000E+30                 0       
- NEXT SEEDS:2B11E428      27       0       0       0       0      18    3039       0       0
-    2700000               2300000               2300000             4.6215896E-04         1.0000000E+30                 0       
- NEXT SEEDS:389670B8      27       0       0       0       0      18    3039       0       0
-    2800000               2200000               2200000             4.5701707E-04         1.0000000E+30                 0       
- NEXT SEEDS: A6F9E26      28       0       0       0       0      18    3039       0       0
-    2900000               2100000               2100000             4.5749767E-04         1.0000000E+30                 0       
- NEXT SEEDS:17DBE686      28       0       0       0       0      18    3039       0       0
-    3000000               2000000               2000000             4.5536221E-04         1.0000000E+30                 0       
- NEXT SEEDS:2559C14F      28       0       0       0       0      18    3039       0       0
-    3100000               1900000               1900000             4.5280615E-04         1.0000000E+30                 0       
- NEXT SEEDS:32BEE6CE      28       0       0       0       0      18    3039       0       0
-    3200000               1800000               1800000             4.4944743E-04         1.0000000E+30                 0       
- NEXT SEEDS: 4996200      29       0       0       0       0      18    3039       0       0
-    3300000               1700000               1700000             4.4509894E-04         1.0000000E+30                 0       
- NEXT SEEDS:12047831      29       0       0       0       0      18    3039       0       0
-    3400000               1600000               1600000             4.4519125E-04         1.0000000E+30                 0       
- NEXT SEEDS:1F7090CC      29       0       0       0       0      18    3039       0       0
-    3500000               1500000               1500000             4.4594513E-04         1.0000000E+30                 0       
- NEXT SEEDS:2CEA68BD      29       0       0       0       0      18    3039       0       0
-    3600000               1400000               1400000             4.4662664E-04         1.0000000E+30                 0       
- NEXT SEEDS:3A56BC5F      29       0       0       0       0      18    3039       0       0
-    3700000               1300000               1300000             4.4738310E-04         1.0000000E+30                 0       
- NEXT SEEDS: C49BF19      2A       0       0       0       0      18    3039       0       0
-    3800000               1200000               1200000             4.4795194E-04         1.0000000E+30                 0       
- NEXT SEEDS:19A6DF09      2A       0       0       0       0      18    3039       0       0
-    3900000               1100000               1100000             4.4848838E-04         1.0000000E+30                 0       
- NEXT SEEDS:27055D0C      2A       0       0       0       0      18    3039       0       0
-    4000000               1000000               1000000             4.4903042E-04         1.0000000E+30                 0       
- NEXT SEEDS:346D58E1      2A       0       0       0       0      18    3039       0       0
-    4100000                900000                900000             4.4957391E-04         1.0000000E+30                 0       
- NEXT SEEDS: 6458763      2B       0       0       0       0      18    3039       0       0
-    4200000                800000                800000             4.5014991E-04         1.0000000E+30                 0       
- NEXT SEEDS:13CF5D1F      2B       0       0       0       0      18    3039       0       0
-    4300000                700000                700000             4.5061778E-04         1.0000000E+30                 0       
- NEXT SEEDS:21392CE0      2B       0       0       0       0      18    3039       0       0
-    4400000                600000                600000             4.5108195E-04         1.0000000E+30                 0       
- NEXT SEEDS:2EA9A617      2B       0       0       0       0      18    3039       0       0
-    4500000                500000                500000             4.5150496E-04         1.0000000E+30                 0       
- NEXT SEEDS:  77D39E      2C       0       0       0       0      18    3039       0       0
-    4600000                400000                400000             4.5192589E-04         1.0000000E+30                 0       
- NEXT SEEDS: DE7E286      2C       0       0       0       0      18    3039       0       0
-    4700000                300000                300000             4.5229767E-04         1.0000000E+30                 0       
- NEXT SEEDS:1B4E89DB      2C       0       0       0       0      18    3039       0       0
-    4800000                200000                200000             4.5271087E-04         1.0000000E+30                 0       
- NEXT SEEDS:28C7CC97      2C       0       0       0       0      18    3039       0       0
-    4900000                100000                100000             4.5309789E-04         1.0000000E+30                 0       
- NEXT SEEDS:363E8B00      2C       0       0       0       0      18    3039       0       0
-    4999950                    50                    50             4.5336126E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80BBD15      2D       0       0       0       0      18    3039       0       0
-    4999951                    49                    49             4.5336117E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80BD00F      2D       0       0       0       0      18    3039       0       0
-    4999952                    48                    48             4.5336118E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80BD6DF      2D       0       0       0       0      18    3039       0       0
-    4999953                    47                    47             4.5336124E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80BDC72      2D       0       0       0       0      18    3039       0       0
-    4999954                    46                    46             4.5336120E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80BDF60      2D       0       0       0       0      18    3039       0       0
-    4999955                    45                    45             4.5336120E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80BE350      2D       0       0       0       0      18    3039       0       0
-    4999956                    44                    44             4.5336116E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80BE752      2D       0       0       0       0      18    3039       0       0
-    4999957                    43                    43             4.5336117E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80BEE69      2D       0       0       0       0      18    3039       0       0
-    4999958                    42                    42             4.5336127E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C0008      2D       0       0       0       0      18    3039       0       0
-    4999959                    41                    41             4.5336128E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C0524      2D       0       0       0       0      18    3039       0       0
-    4999960                    40                    40             4.5336129E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C09FC      2D       0       0       0       0      18    3039       0       0
-    4999961                    39                    39             4.5336129E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C0D10      2D       0       0       0       0      18    3039       0       0
-    4999962                    38                    38             4.5336130E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C1248      2D       0       0       0       0      18    3039       0       0
-    4999963                    37                    37             4.5336126E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C15A5      2D       0       0       0       0      18    3039       0       0
-    4999964                    36                    36             4.5336126E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C1CFF      2D       0       0       0       0      18    3039       0       0
-    4999965                    35                    35             4.5336127E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C205C      2D       0       0       0       0      18    3039       0       0
-    4999966                    34                    34             4.5336123E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C23DA      2D       0       0       0       0      18    3039       0       0
-    4999967                    33                    33             4.5336124E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C2880      2D       0       0       0       0      18    3039       0       0
-    4999968                    32                    32             4.5336124E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C2EDF      2D       0       0       0       0      18    3039       0       0
-    4999969                    31                    31             4.5336130E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C3EFF      2D       0       0       0       0      18    3039       0       0
-    4999970                    30                    30             4.5336136E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C44AB      2D       0       0       0       0      18    3039       0       0
-    4999971                    29                    29             4.5336131E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C489F      2D       0       0       0       0      18    3039       0       0
-    4999972                    28                    28             4.5336132E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C4CDD      2D       0       0       0       0      18    3039       0       0
-    4999973                    27                    27             4.5336133E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C52E4      2D       0       0       0       0      18    3039       0       0
-    4999974                    26                    26             4.5336133E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C5836      2D       0       0       0       0      18    3039       0       0
-    4999975                    25                    25             4.5336129E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C5B94      2D       0       0       0       0      18    3039       0       0
-    4999976                    24                    24             4.5336130E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C6003      2D       0       0       0       0      18    3039       0       0
-    4999977                    23                    23             4.5336131E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C655A      2D       0       0       0       0      18    3039       0       0
-    4999978                    22                    22             4.5336131E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C69AC      2D       0       0       0       0      18    3039       0       0
-    4999979                    21                    21             4.5336127E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C6D93      2D       0       0       0       0      18    3039       0       0
-    4999980                    20                    20             4.5336128E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C7215      2D       0       0       0       0      18    3039       0       0
-    4999981                    19                    19             4.5336129E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C7539      2D       0       0       0       0      18    3039       0       0
-    4999982                    18                    18             4.5336129E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C79AF      2D       0       0       0       0      18    3039       0       0
-    4999983                    17                    17             4.5336125E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C7D1E      2D       0       0       0       0      18    3039       0       0
-    4999984                    16                    16             4.5336126E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C82FB      2D       0       0       0       0      18    3039       0       0
-    4999985                    15                    15             4.5336127E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C8776      2D       0       0       0       0      18    3039       0       0
-    4999986                    14                    14             4.5336127E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C8E02      2D       0       0       0       0      18    3039       0       0
-    4999987                    13                    13             4.5336128E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C9297      2D       0       0       0       0      18    3039       0       0
-    4999988                    12                    12             4.5336129E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C978A      2D       0       0       0       0      18    3039       0       0
-    4999989                    11                    11             4.5336124E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C9A30      2D       0       0       0       0      18    3039       0       0
-    4999990                    10                    10             4.5336125E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80C9EE1      2D       0       0       0       0      18    3039       0       0
-    4999991                     9                     9             4.5336121E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80CA502      2D       0       0       0       0      18    3039       0       0
-    4999992                     8                     8             4.5336122E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80CA937      2D       0       0       0       0      18    3039       0       0
-    4999993                     7                     7             4.5336122E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80CAD57      2D       0       0       0       0      18    3039       0       0
-    4999994                     6                     6             4.5336123E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80CB27A      2D       0       0       0       0      18    3039       0       0
-    4999995                     5                     5             4.5336114E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80CB289      2D       0       0       0       0      18    3039       0       0
-    4999996                     4                     4             4.5336105E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80CB7D7      2D       0       0       0       0      18    3039       0       0
-    4999997                     3                     3             4.5336096E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80CBC3D      2D       0       0       0       0      18    3039       0       0
-    4999998                     2                     2             4.5336097E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80CC1AE      2D       0       0       0       0      18    3039       0       0
-    4999999                     1                     1             4.5336122E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80CE193      2D       0       0       0       0      18    3039       0       0
-    5000000                     0                     1             4.5336122E-04         1.0000000E+30                 0       
- NEXT SEEDS: 80CE664      2D       0       0       0       0      18    3039       0       0
+ NEXT SEEDS:24D8E8C4      6F       0       0       0       0      18    3039       0       0
+          1               4999999               4999999             3.9434433E-04         1.0000000E+30                 0       
+ NEXT SEEDS:24D8ED49      6F       0       0       0       0      18    3039       0       0
+     100000               4900000               4900000             1.4729801E-03         1.0000000E+30                 0       
+ NEXT SEEDS:1573B525      70       0       0       0       0      18    3039       0       0
+     200000               4800000               4800000             1.4758096E-03         1.0000000E+30                 0       
+ NEXT SEEDS: 64154A8      71       0       0       0       0      18    3039       0       0
+     300000               4700000               4700000             1.3017975E-03         1.0000000E+30                 0       
+ NEXT SEEDS:32C038BF      71       0       0       0       0      18    3039       0       0
+     400000               4600000               4600000             1.2005227E-03         1.0000000E+30                 0       
+ NEXT SEEDS:2393AF99      72       0       0       0       0      18    3039       0       0
+     500000               4500000               4500000             1.2006773E-03         1.0000000E+30                 0       
+ NEXT SEEDS:147DE06A      73       0       0       0       0      18    3039       0       0
+     600000               4400000               4400000             1.2443758E-03         1.0000000E+30                 0       
+ NEXT SEEDS: 501A7B0      74       0       0       0       0      18    3039       0       0
+     700000               4300000               4300000             1.2767046E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3163EB48      74       0       0       0       0      18    3039       0       0
+     800000               4200000               4200000             1.2999500E-03         1.0000000E+30                 0       
+ NEXT SEEDS:21E80A81      75       0       0       0       0      18    3039       0       0
+     900000               4100000               4100000             1.3182461E-03         1.0000000E+30                 0       
+ NEXT SEEDS:1280D83B      76       0       0       0       0      18    3039       0       0
+    1000000               4000000               4000000             1.3332915E-03         1.0000000E+30                 0       
+ NEXT SEEDS: 331859A      77       0       0       0       0      18    3039       0       0
+    1100000               3900000               3900000             1.3463731E-03         1.0000000E+30                 0       
+ NEXT SEEDS:2FC3402B      77       0       0       0       0      18    3039       0       0
+    1200000               3800000               3800000             1.3577088E-03         1.0000000E+30                 0       
+ NEXT SEEDS:20E560AC      78       0       0       0       0      18    3039       0       0
+    1300000               3700000               3700000             1.3670836E-03         1.0000000E+30                 0       
+ NEXT SEEDS:11EC9DF8      79       0       0       0       0      18    3039       0       0
+    1400000               3600000               3600000             1.3748845E-03         1.0000000E+30                 0       
+ NEXT SEEDS: 2D45B68      7A       0       0       0       0      18    3039       0       0
+    1500000               3500000               3500000             1.3809775E-03         1.0000000E+30                 0       
+ NEXT SEEDS:2F0FFA01      7A       0       0       0       0      18    3039       0       0
+    1600000               3400000               3400000             1.3866276E-03         1.0000000E+30                 0       
+ NEXT SEEDS:1FD7D4C1      7B       0       0       0       0      18    3039       0       0
+    1700000               3300000               3300000             1.3918645E-03         1.0000000E+30                 0       
+ NEXT SEEDS:10BB8E13      7C       0       0       0       0      18    3039       0       0
+    1800000               3200000               3200000             1.3962632E-03         1.0000000E+30                 0       
+ NEXT SEEDS: 182693D      7D       0       0       0       0      18    3039       0       0
+    1900000               3100000               3100000             1.3995222E-03         1.0000000E+30                 0       
+ NEXT SEEDS:2D81F1B8      7D       0       0       0       0      18    3039       0       0
+    2000000               3000000               3000000             1.4030035E-03         1.0000000E+30                 0       
+ NEXT SEEDS:1E33770B      7E       0       0       0       0      18    3039       0       0
+    2100000               2900000               2900000             1.4058442E-03         1.0000000E+30                 0       
+ NEXT SEEDS: EB81619      7F       0       0       0       0      18    3039       0       0
+    2200000               2800000               2800000             1.4088757E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3B1F78B2      7F       0       0       0       0      18    3039       0       0
+    2300000               2700000               2700000             1.4114576E-03         1.0000000E+30                 0       
+ NEXT SEEDS:2BD2A8BD      80       0       0       0       0      18    3039       0       0
+    2400000               2600000               2600000             1.4144264E-03         1.0000000E+30                 0       
+ NEXT SEEDS:1CF328E5      81       0       0       0       0      18    3039       0       0
+    2500000               2500000               2500000             1.4163498E-03         1.0000000E+30                 0       
+ NEXT SEEDS: D794890      82       0       0       0       0      18    3039       0       0
+    2600000               2400000               2400000             1.4191853E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3A6BD596      82       0       0       0       0      18    3039       0       0
+    2700000               2300000               2300000             1.4210783E-03         1.0000000E+30                 0       
+ NEXT SEEDS:2B296EA1      83       0       0       0       0      18    3039       0       0
+    2800000               2200000               2200000             1.4227433E-03         1.0000000E+30                 0       
+ NEXT SEEDS:1BD1AA6A      84       0       0       0       0      18    3039       0       0
+    2900000               2100000               2100000             1.4248229E-03         1.0000000E+30                 0       
+ NEXT SEEDS: CF2B053      85       0       0       0       0      18    3039       0       0
+    3000000               2000000               2000000             1.4262391E-03         1.0000000E+30                 0       
+ NEXT SEEDS:39309B90      85       0       0       0       0      18    3039       0       0
+    3100000               1900000               1900000             1.4277585E-03         1.0000000E+30                 0       
+ NEXT SEEDS:2A057EED      86       0       0       0       0      18    3039       0       0
+    3200000               1800000               1800000             1.4289112E-03         1.0000000E+30                 0       
+ NEXT SEEDS:1A974E0C      87       0       0       0       0      18    3039       0       0
+    3300000               1700000               1700000             1.4304879E-03         1.0000000E+30                 0       
+ NEXT SEEDS: B9F6FD0      88       0       0       0       0      18    3039       0       0
+    3400000               1600000               1600000             1.4315338E-03         1.0000000E+30                 0       
+ NEXT SEEDS:37DA8E35      88       0       0       0       0      18    3039       0       0
+    3500000               1500000               1500000             1.4326556E-03         1.0000000E+30                 0       
+ NEXT SEEDS:2894D85B      89       0       0       0       0      18    3039       0       0
+    3600000               1400000               1400000             1.4340246E-03         1.0000000E+30                 0       
+ NEXT SEEDS:19ACD610      8A       0       0       0       0      18    3039       0       0
+    3700000               1300000               1300000             1.4348299E-03         1.0000000E+30                 0       
+ NEXT SEEDS: A363A89      8B       0       0       0       0      18    3039       0       0
+    3800000               1200000               1200000             1.4358999E-03         1.0000000E+30                 0       
+ NEXT SEEDS:36B3AC21      8B       0       0       0       0      18    3039       0       0
+    3900000               1100000               1100000             1.4366473E-03         1.0000000E+30                 0       
+ NEXT SEEDS:2746DC22      8C       0       0       0       0      18    3039       0       0
+    4000000               1000000               1000000             1.4376200E-03         1.0000000E+30                 0       
+ NEXT SEEDS:18301237      8D       0       0       0       0      18    3039       0       0
+    4100000                900000                900000             1.4382901E-03         1.0000000E+30                 0       
+ NEXT SEEDS: 8C53221      8E       0       0       0       0      18    3039       0       0
+    4200000                800000                800000             1.4392545E-03         1.0000000E+30                 0       
+ NEXT SEEDS:355639BE      8E       0       0       0       0      18    3039       0       0
+    4300000                700000                700000             1.4400582E-03         1.0000000E+30                 0       
+ NEXT SEEDS:262ED6C7      8F       0       0       0       0      18    3039       0       0
+    4400000                600000                600000             1.4409326E-03         1.0000000E+30                 0       
+ NEXT SEEDS:172D1752      90       0       0       0       0      18    3039       0       0
+    4500000                500000                500000             1.4416541E-03         1.0000000E+30                 0       
+ NEXT SEEDS: 80382E8      91       0       0       0       0      18    3039       0       0
+    4600000                400000                400000             1.4425692E-03         1.0000000E+30                 0       
+ NEXT SEEDS:34BB28EB      91       0       0       0       0      18    3039       0       0
+    4700000                300000                300000             1.4433886E-03         1.0000000E+30                 0       
+ NEXT SEEDS:25CC3EDA      92       0       0       0       0      18    3039       0       0
+    4800000                200000                200000             1.4440609E-03         1.0000000E+30                 0       
+ NEXT SEEDS:16B282C7      93       0       0       0       0      18    3039       0       0
+    4900000                100000                100000             1.4447691E-03         1.0000000E+30                 0       
+ NEXT SEEDS: 7B21370      94       0       0       0       0      18    3039       0       0
+    4999950                    50                    50             1.4454101E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3431D6F4      94       0       0       0       0      18    3039       0       0
+    4999951                    49                    49             1.4454099E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3431DC04      94       0       0       0       0      18    3039       0       0
+    4999952                    48                    48             1.4454097E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3431E17B      94       0       0       0       0      18    3039       0       0
+    4999953                    47                    47             1.4454108E-03         1.0000000E+30                 0       
+ NEXT SEEDS:34326535      94       0       0       0       0      18    3039       0       0
+    4999954                    46                    46             1.4454106E-03         1.0000000E+30                 0       
+ NEXT SEEDS:343269D8      94       0       0       0       0      18    3039       0       0
+    4999955                    45                    45             1.4454118E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3432FE47      94       0       0       0       0      18    3039       0       0
+    4999956                    44                    44             1.4454116E-03         1.0000000E+30                 0       
+ NEXT SEEDS:34330387      94       0       0       0       0      18    3039       0       0
+    4999957                    43                    43             1.4454113E-03         1.0000000E+30                 0       
+ NEXT SEEDS:34330808      94       0       0       0       0      18    3039       0       0
+    4999958                    42                    42             1.4454121E-03         1.0000000E+30                 0       
+ NEXT SEEDS:34337B21      94       0       0       0       0      18    3039       0       0
+    4999959                    41                    41             1.4454119E-03         1.0000000E+30                 0       
+ NEXT SEEDS:34337E7C      94       0       0       0       0      18    3039       0       0
+    4999960                    40                    40             1.4454117E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3433826D      94       0       0       0       0      18    3039       0       0
+    4999961                    39                    39             1.4454114E-03         1.0000000E+30                 0       
+ NEXT SEEDS:34338527      94       0       0       0       0      18    3039       0       0
+    4999962                    38                    38             1.4454124E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3434033F      94       0       0       0       0      18    3039       0       0
+    4999963                    37                    37             1.4454130E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3434695F      94       0       0       0       0      18    3039       0       0
+    4999964                    36                    36             1.4454128E-03         1.0000000E+30                 0       
+ NEXT SEEDS:34346EB4      94       0       0       0       0      18    3039       0       0
+    4999965                    35                    35             1.4454126E-03         1.0000000E+30                 0       
+ NEXT SEEDS:343471F4      94       0       0       0       0      18    3039       0       0
+    4999966                    34                    34             1.4454124E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3434766F      94       0       0       0       0      18    3039       0       0
+    4999967                    33                    33             1.4454123E-03         1.0000000E+30                 0       
+ NEXT SEEDS:343487BB      94       0       0       0       0      18    3039       0       0
+    4999968                    32                    32             1.4454121E-03         1.0000000E+30                 0       
+ NEXT SEEDS:34348BEB      94       0       0       0       0      18    3039       0       0
+    4999969                    31                    31             1.4454119E-03         1.0000000E+30                 0       
+ NEXT SEEDS:343491AD      94       0       0       0       0      18    3039       0       0
+    4999970                    30                    30             1.4454117E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3434986C      94       0       0       0       0      18    3039       0       0
+    4999971                    29                    29             1.4454121E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3434D750      94       0       0       0       0      18    3039       0       0
+    4999972                    28                    28             1.4454119E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3434DBD7      94       0       0       0       0      18    3039       0       0
+    4999973                    27                    27             1.4454117E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3434E197      94       0       0       0       0      18    3039       0       0
+    4999974                    26                    26             1.4454115E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3434E70D      94       0       0       0       0      18    3039       0       0
+    4999975                    25                    25             1.4454115E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3434F7DF      94       0       0       0       0      18    3039       0       0
+    4999976                    24                    24             1.4454113E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3434FC1C      94       0       0       0       0      18    3039       0       0
+    4999977                    23                    23             1.4454122E-03         1.0000000E+30                 0       
+ NEXT SEEDS:343572B7      94       0       0       0       0      18    3039       0       0
+    4999978                    22                    22             1.4454121E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3435776C      94       0       0       0       0      18    3039       0       0
+    4999979                    21                    21             1.4454118E-03         1.0000000E+30                 0       
+ NEXT SEEDS:34357A46      94       0       0       0       0      18    3039       0       0
+    4999980                    20                    20             1.4454116E-03         1.0000000E+30                 0       
+ NEXT SEEDS:34357DBB      94       0       0       0       0      18    3039       0       0
+    4999981                    19                    19             1.4454114E-03         1.0000000E+30                 0       
+ NEXT SEEDS:343581FF      94       0       0       0       0      18    3039       0       0
+    4999982                    18                    18             1.4454112E-03         1.0000000E+30                 0       
+ NEXT SEEDS:343584ED      94       0       0       0       0      18    3039       0       0
+    4999983                    17                    17             1.4454109E-03         1.0000000E+30                 0       
+ NEXT SEEDS:343589ED      94       0       0       0       0      18    3039       0       0
+    4999984                    16                    16             1.4454107E-03         1.0000000E+30                 0       
+ NEXT SEEDS:34358F9C      94       0       0       0       0      18    3039       0       0
+    4999985                    15                    15             1.4454105E-03         1.0000000E+30                 0       
+ NEXT SEEDS:34359510      94       0       0       0       0      18    3039       0       0
+    4999986                    14                    14             1.4454103E-03         1.0000000E+30                 0       
+ NEXT SEEDS:34359809      94       0       0       0       0      18    3039       0       0
+    4999987                    13                    13             1.4454114E-03         1.0000000E+30                 0       
+ NEXT SEEDS:34361B33      94       0       0       0       0      18    3039       0       0
+    4999988                    12                    12             1.4454112E-03         1.0000000E+30                 0       
+ NEXT SEEDS:34361E5B      94       0       0       0       0      18    3039       0       0
+    4999989                    11                    11             1.4454109E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3436221D      94       0       0       0       0      18    3039       0       0
+    4999990                    10                    10             1.4454112E-03         1.0000000E+30                 0       
+ NEXT SEEDS:34366159      94       0       0       0       0      18    3039       0       0
+    4999991                     9                     9             1.4454110E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3436658B      94       0       0       0       0      18    3039       0       0
+    4999992                     8                     8             1.4454108E-03         1.0000000E+30                 0       
+ NEXT SEEDS:34366A8E      94       0       0       0       0      18    3039       0       0
+    4999993                     7                     7             1.4454106E-03         1.0000000E+30                 0       
+ NEXT SEEDS:34366F30      94       0       0       0       0      18    3039       0       0
+    4999994                     6                     6             1.4454108E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3436A713      94       0       0       0       0      18    3039       0       0
+    4999995                     5                     5             1.4454107E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3436ACAD      94       0       0       0       0      18    3039       0       0
+    4999996                     4                     4             1.4454105E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3436B350      94       0       0       0       0      18    3039       0       0
+    4999997                     3                     3             1.4454103E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3436B65E      94       0       0       0       0      18    3039       0       0
+    4999998                     2                     2             1.4454101E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3436BC09      94       0       0       0       0      18    3039       0       0
+    4999999                     1                     1             1.4454099E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3436C027      94       0       0       0       0      18    3039       0       0
+    5000000                     0                     1             1.4454097E-03         1.0000000E+30                 0       
+ NEXT SEEDS:3436C3FF      94       0       0       0       0      18    3039       0       0
  All cases handled by Feeder.
 1Region # name     volume         ALL-PART Star Density   BEAMPART Star Density   ENERGY        Density   EM-ENRGY      Density   
                 in cubic cm       Stars/cm**3             Stars/cm**3               GeV/cm**3               GeV/cm**3          
                                   /one beam particle      /one beam particle      /one beam particle      /one beam particle   
 
-      1 BLKBODY  1.000000000D+00         0.000000000D+00         0.000000000D+00         6.907129402D-06         6.907129402D-06
-      2 POWIETRZ 1.000000000D+00         0.000000000D+00         0.000000000D+00         1.957205119D-07         1.957205119D-07
-      3 ZRODLO   1.000000000D+00         0.000000000D+00         0.000000000D+00         4.691372250D-05         4.691372250D-05
-      4 KOLIMAT  1.000000000D+00         0.000000000D+00         0.000000000D+00         2.857131395D-08         2.857131395D-08
-      5 FANTOM   1.000000000D+00         0.000000000D+00         0.000000000D+00         7.843598104D-07         7.843598104D-07
-      6 KAPSULA  1.000000000D+00         0.000000000D+00         0.000000000D+00         5.845909081D-04         5.845909081D-04
-      7 OSLONA   1.000000000D+00         0.000000000D+00         0.000000000D+00         2.257958899D-05         2.257958899D-05
+      1 BLKBODY  1.000000000D+00         0.000000000D+00         0.000000000D+00         3.693665096D-06         3.693665096D-06
+      2 POWIETRZ 1.000000000D+00         0.000000000D+00         0.000000000D+00         1.051432651D-08         1.051432651D-08
+      3 ZRODLO   1.000000000D+00         0.000000000D+00         0.000000000D+00         4.821820664D-05         4.821820664D-05
+      4 KOLIMAT  1.000000000D+00         0.000000000D+00         0.000000000D+00         1.194173977D-04         1.194173977D-04
+      5 FANTOM   1.000000000D+00         0.000000000D+00         0.000000000D+00         4.241060722D-08         4.241060722D-08
+      6 KAPSULA  1.000000000D+00         0.000000000D+00         0.000000000D+00         4.906177860D-04         4.906177860D-04
+      7 OSLONA   1.000000000D+00         0.000000000D+00         0.000000000D+00         2.001809563D-11         2.001809563D-11
 
- Total (integrated over volume):         0.000000000D+00         0.000000000D+00         6.620000006D-04         6.620000006D-04
+ Total (integrated over volume):         0.000000000D+00         0.000000000D+00         6.620000004D-04         6.620000004D-04
 
  ***** Next control card *****   STOP       0.000       0.000       0.000       0.000       0.000       0.000                
 
 
  **** Total number of not-performed scatterings in EMF  :          0
- **** Total number of scatterings with no  LDA  in EMF  :      85076
+ **** Total number of scatterings with no  LDA  in EMF  :      78620
  **** Ratio of rejected/accepted samplings from the Moliere's distribution in EMF  :   0.0000
- **** ( Total multiple scatterings: 3.4700E+08: Total single scatterings: 1.2326E+08 )
+ **** ( Total multiple scatterings: 4.5134E+08: Total single scatterings: 8.8775E+08 )
 
 
 
@@ -2105,24 +2105,24 @@ File Version:_    43.0
   Total number of low energy neutron interactions:                  0
   Total weight of the low energy neutron interactions: 0.000000E+00
 
-  Total CPU time used to follow all primary particles:   2.267E+03 seconds of:                                                   
-  Average CPU time used to follow a primary particle:    4.534E-04 seconds of:                                                   
-  Maximum CPU time used to follow a primary particle:    6.104E-03 seconds of:                                                   
+  Total CPU time used to follow all primary particles:   7.227E+03 seconds of:                                                   
+  Average CPU time used to follow a primary particle:    1.445E-03 seconds of:                                                   
+  Maximum CPU time used to follow a primary particle:    1.611E-02 seconds of:                                                   
   Residual CPU time left:                                1.000E+30 seconds of:                                                   
 
 
    6.6200E-04  (100.%) GeV available per beam particle divided into
  Prompt radiation      Radioactive decays
    0.0000E+00  ( 0.0%)   0.0000E+00 ( 0.0%) GeV hadron and muon dE/dx
-   6.5509E-04  (99.0%)   0.0000E+00 ( 0.0%) GeV electro-magnetic showers
+   6.5831E-04  (99.4%)   0.0000E+00 ( 0.0%) GeV electro-magnetic showers
    0.0000E+00  ( 0.0%)   0.0000E+00 ( 0.0%) GeV nuclear recoils and heavy fragments
    0.0000E+00  ( 0.0%)   0.0000E+00 ( 0.0%) GeV particles below threshold
    0.0000E+00  ( 0.0%)   0.0000E+00 ( 0.0%) GeV residual excitation energy
    0.0000E+00  ( 0.0%)   0.0000E+00 ( 0.0%) GeV low energy neutrons
-   6.9071E-06  ( 1.0%)   0.0000E+00 ( 0.0%) GeV particles escaping the system
+   3.6937E-06  ( 0.6%)   0.0000E+00 ( 0.0%) GeV particles escaping the system
    0.0000E+00  ( 0.0%)   0.0000E+00 ( 0.0%) GeV particles discarded
    0.0000E+00  ( 0.0%)   0.0000E+00 ( 0.0%) GeV particles out of time limit
-  -5.7510E-13  (-0.0%)                      GeV missing
+  -5.8065E-13  (-0.0%)                      GeV missing
 
 
 

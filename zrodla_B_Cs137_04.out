@@ -9,8 +9,8 @@ Dir:   /fluka_master/fluka4-3.4
 Data:  /fluka_master/fluka4-3.4/data
 Exec:  /fluka_master/fluka4-3.4/bin/fluka
 Input: /nahema/fluka_work/vkedwoj/fluka-projekt/zrodla_B_Cs137_04.inp
-Initial seed copied from /fluka_master/fluka4-3.4/data
-Running fluka in /nahema/fluka_work/vkedwoj/fluka-projekt/fluka_2631969
+Initial seed already exists
+Running fluka in /nahema/fluka_work/vkedwoj/fluka-projekt/fluka_3236376
 
 ======================== Running FLUKA for cycle # 1 ========================
 Removing links

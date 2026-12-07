@@ -15,203 +15,105 @@ End
 Run: zrodla_B_Cs137_01
 	Rnd:      1
 	Status:   3
-	StartRun: 1796566298.8493288
+	StartRun: 1796659130.8509688
 	Parent:   <default>
 	open:     1
 End
 Run: zrodla_B_Cs137_02
 	Rnd:      2
 	Status:   3
-	StartRun: 1796566298.8593307
+	StartRun: 1796659130.8644657
 	Parent:   <default>
 	open:     1
 End
 Run: zrodla_B_Cs137_03
 	Rnd:      3
 	Status:   3
-	StartRun: 1796566298.8699486
+	StartRun: 1796659130.8794665
 	Parent:   <default>
 	open:     1
 End
 Run: zrodla_B_Cs137_04
 	Rnd:      4
 	Status:   3
-	StartRun: 1796566298.8803804
+	StartRun: 1796659130.8943868
 	Parent:   <default>
 	open:     1
 End
 Run: zrodla_B_Cs137_05
 	Rnd:      5
 	Status:   3
-	StartRun: 1796566298.8914924
+	StartRun: 1796659130.9110243
 	Parent:   <default>
 	open:     1
 End
 Run: zrodla_B_Cs137_06
 	Rnd:      6
 	Status:   3
-	StartRun: 1796566298.9032252
+	StartRun: 1796659130.9272037
 	Parent:   <default>
 	open:     1
 End
 Run: zrodla_B_Cs137_07
 	Rnd:      7
 	Status:   3
-	StartRun: 1796566298.9153285
+	StartRun: 1796659130.9459922
 	Parent:   <default>
 	open:     1
 End
 Run: zrodla_B_Cs137_08
 	Rnd:      8
 	Status:   3
-	StartRun: 1796566298.9289727
+	StartRun: 1796659130.9655766
 	Parent:   <default>
 	open:     1
 End
 Run: zrodla_B_Cs137_09
 	Rnd:      9
 	Status:   3
-	StartRun: 1796566298.9433227
+	StartRun: 1796659130.986433
 	Parent:   <default>
 	open:     1
 End
 Run: zrodla_B_Cs137_10
 	Rnd:      10
 	Status:   3
-	StartRun: 1796566298.956939
+	StartRun: 1796659131.0066938
 	Parent:   <default>
 	open:     1
 End
 Run: zrodla_B_Cs137_11
 	Rnd:      11
 	Status:   3
-	StartRun: 1796566298.9722552
+	StartRun: 1796659131.0276704
 	Parent:   <default>
 	open:     1
 End
 Run: zrodla_B_Cs137_12
 	Rnd:      12
 	Status:   3
-	StartRun: 1796566298.9872885
+	StartRun: 1796659131.0489337
 	Parent:   <default>
 	open:     1
 End
 Run: zrodla_B_Cs137_13
 	Rnd:      13
 	Status:   3
-	StartRun: 1796566299.0037625
+	StartRun: 1796659131.0739846
 	Parent:   <default>
 	open:     1
 End
 Run: zrodla_B_Cs137_14
 	Rnd:      14
 	Status:   3
-	StartRun: 1796566299.0204976
+	StartRun: 1796659131.0973046
 	Parent:   <default>
 	open:     1
 End
 Run: zrodla_B_Cs137_15
 	Rnd:      15
 	Status:   3
-	StartRun: 1796566299.0386171
-	Parent:   <default>
-	open:     1
-End
-Run: zrodla_B_Cs137_16
-	Rnd:      16
-	Status:   3
-	StartRun: 1796566299.0569263
-	Parent:   <default>
-	open:     1
-End
-Run: zrodla_B_Cs137_17
-	Rnd:      17
-	Status:   3
-	StartRun: 1796566299.0785131
-	Parent:   <default>
-	open:     1
-End
-Run: zrodla_B_Cs137_18
-	Rnd:      18
-	Status:   3
-	StartRun: 1796566299.0982256
-	Parent:   <default>
-	open:     1
-End
-Run: zrodla_B_Cs137_19
-	Rnd:      19
-	Status:   3
-	StartRun: 1796566299.126115
-	Parent:   <default>
-	open:     1
-End
-Run: zrodla_B_Cs137_20
-	Rnd:      20
-	Status:   3
-	StartRun: 1796566299.1622126
-	Parent:   <default>
-	open:     1
-End
-Run: zrodla_B_Cs137_21
-	Rnd:      21
-	Status:   3
-	StartRun: 1796566299.196108
-	Parent:   <default>
-	open:     1
-End
-Run: zrodla_B_Cs137_22
-	Rnd:      22
-	Status:   3
-	StartRun: 1796566299.2282107
-	Parent:   <default>
-	open:     1
-End
-Run: zrodla_B_Cs137_23
-	Rnd:      23
-	Status:   3
-	StartRun: 1796566299.2597103
-	Parent:   <default>
-	open:     1
-End
-Run: zrodla_B_Cs137_24
-	Rnd:      24
-	Status:   3
-	StartRun: 1796566299.2887888
-	Parent:   <default>
-	open:     1
-End
-Run: zrodla_B_Cs137_25
-	Rnd:      25
-	Status:   3
-	StartRun: 1796566299.3164203
-	Parent:   <default>
-	open:     1
-End
-Run: zrodla_B_Cs137_26
-	Rnd:      26
-	Status:   3
-	StartRun: 1796566299.343891
-	Parent:   <default>
-	open:     1
-End
-Run: zrodla_B_Cs137_27
-	Rnd:      27
-	Status:   3
-	StartRun: 1796566299.3707576
-	Parent:   <default>
-	open:     1
-End
-Run: zrodla_B_Cs137_28
-	Rnd:      28
-	Status:   3
-	StartRun: 1796566299.3991575
-	Parent:   <default>
-	open:     1
-End
-Run: zrodla_B_Cs137_29
-	Rnd:      29
-	Status:   3
-	StartRun: 1796566299.4278767
+	StartRun: 1796659131.123968
 	Parent:   <default>
 	open:     1
 End
@@ -257,9 +159,9 @@ Plot: Mapa XZ
 	datafile: zrodla_B_Cs137_21.bnn
 	grid: 0
 	hist: 2D Projection
-	int: 7.3969115098000612E-005
-	max: 7.03483738E-06
-	min: 6.17768361E-15
+	int: 7.4645820923746828E-005
+	max: 7.03688738E-06
+	min: 1.03874361E-13
 	norm: 9.817e8
 	open: 1
 	proj: Y
@@ -275,9 +177,9 @@ Plot: Profil wzdluz z
 	errors: 1
 	grid: 0
 	hist: 1D Projection
-	int: 8.8526744967271793E-006
-	max: 1.66946904E-07
-	min: 1.31413882E-11
+	int: 8.8973822548783985E-006
+	max: 1.65352702E-07
+	min: 7.48685419E-11
 	norm: 9.817e8
 	open: 1
 	title: Moc dawki wzdłuż osi Z
