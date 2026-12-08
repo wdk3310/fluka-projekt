@@ -124,15 +124,16 @@ Plot: Red
 	basisu: 0 0 1
 	basisv: 1 0 0
 	coord: Z-X
-	extends: 100.0 48.375451263537904
+	extends: 33.48979766803841 25.117348251028808
 	group: Geometry
 	layer: Media
+	origin: 0.391408 0 19.1184
 End
 Plot: Green
 	Type: Geometry
 	basisu: 0.836516 0.0173377 0.547668
 	basisv: 0.224144 0.901221 -0.370891
-	extends: 100.0 48.375451263537904
+	extends: 100.0 75.0
 	group: Geometry
 	layer: 3D
 End
@@ -140,16 +141,18 @@ Plot: Blue
 	Type: Geometry
 	basisu: 0 0 1
 	coord: Z-Y
-	extends: 100.0 48.25511432009627
+	extends: 33.48979766803841 25.117348251028808
 	group: Geometry
 	layer: Media
+	origin: 0 8.24477 7.43939
 End
 Plot: Magenta
 	Type: Geometry
 	coord: X-Y
-	extends: 100.0 48.25511432009627
+	extends: 99.99999999999999 48.288508557457206
 	group: Geometry
 	layer: Media
+	origin: 23.0732 -2.1085 31
 End
 Plot: Mapa XZ
 	Type: USRBIN

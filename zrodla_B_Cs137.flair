@@ -21,6 +21,7 @@ RPP phm_b -15.0 15.0 -15.0 15.0 50.0 70.0
 END
 REGION BLKBODY 5
 	+blk_b -air_b
+	@select=1
 REGION POWIETRZ 5
 	+air_b -cap_b -shl_b -phm_b
 REGION ZRODLO 5
